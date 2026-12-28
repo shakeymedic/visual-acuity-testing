@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worked cases – Eye Exam in the ED – EM Evidence</title>
+    <meta name="description" content="Twelve illustrated eye emergency cases with answers, for Emergency Department teaching.">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="tailwind.bundle.css">
+    <link rel="stylesheet" href="app.css">
+    <!-- Install as an app (PWA) -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#0891b2">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-title" content="Eye Exam">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+</head>
+<body class="bg-gray-100 min-h-screen p-2 md:p-8 flex justify-center items-start text-slate-800">
+
+<div class="max-w-6xl w-full bg-white shadow-2xl rounded-xl overflow-hidden border border-gray-200">
+
+    <header class="bg-slate-900 text-white p-4 flex items-center justify-between gap-3 border-b-4 border-nhs-blue">
+        <a href="index.html" class="flex items-center gap-3">
+            <img src="https://raw.githubusercontent.com/shakeymedic/wmem/main/emevidence_logo.png" alt="EM Evidence logo" class="h-12 w-auto">
+            <div>
+                <p class="text-[11px] uppercase tracking-wider text-blue-300 font-semibold">Eye Exam in the ED</p>
+                <h1 class="text-lg md:text-2xl font-extrabold tracking-tight leading-tight">Worked cases</h1>
+                <p class="text-blue-200 font-medium text-xs md:text-sm">Decide, then reveal</p>
+            </div>
+        </a>
+        <div class="hidden sm:block text-right">
+            <div class="inline-block bg-nhs-blue px-3 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider">Educational aid · UK practice</div>
+        </div>
+    </header>
+
+    <nav class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-gray-200" aria-label="Sections of the app">
+        <ul class="flex gap-1 overflow-x-auto px-2 py-2 text-xs font-semibold whitespace-nowrap"><li><a href="index.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-house mr-1 opacity-70"></i>Home</a></li><li><a href="exam.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-list-check mr-1 opacity-70"></i>Eye exam</a></li><li><a href="acuity.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-eye mr-1 opacity-70"></i>Visual acuity</a></li><li><a href="fundoscopy.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-circle-dot mr-1 opacity-70"></i>Fundoscopy &amp; drops</a></li><li><a href="red-eye.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-droplet mr-1 opacity-70"></i>Red eye</a></li><li><a href="vision-loss.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-eye-slash mr-1 opacity-70"></i>Vision loss</a></li><li><a href="cases.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700" aria-current="page"><i class="fas fa-user-doctor mr-1 opacity-70"></i>Cases</a></li><li><a href="sources.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-book mr-1 opacity-70"></i>Sources</a></li></ul>
+    </nav>
+
+    <section class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-2"><i class="fas fa-user-doctor text-nhs-blue"></i> Worked cases</h2>
+        <p class="text-xs md:text-sm text-gray-600 max-w-3xl">Twelve invented patients, each with a picture of the key finding. Decide what you think and what you would do, then tap to reveal the answer. Each answer links to the section that explains it.</p>
+        <div class="flex flex-wrap gap-2 mt-3 no-print text-xs" id="caseFilter">
+            <button type="button" data-f="all" class="px-3 py-1 rounded-full bg-nhs-blue text-white font-semibold">All</button>
+            <button type="button" data-f="red" class="px-3 py-1 rounded-full bg-gray-200 font-semibold">Red eye</button>
+            <button type="button" data-f="loss" class="px-3 py-1 rounded-full bg-gray-200 font-semibold">Vision loss</button>
+            <button type="button" data-f="neuro" class="px-3 py-1 rounded-full bg-gray-200 font-semibold">Neuro-ophthalmology</button>
+        </div>
+    </section>
+    <section class="p-4 md:p-8">
+        <div id="caseList" class="space-y-4"></div>
+    </section>
+
+
+    <footer class="bg-slate-50 p-4 md:p-6 text-center border-t border-gray-200 text-xs text-gray-500 space-y-1">
+        <p><strong>Educational aid only.</strong> It does not replace local policies, clinical judgement, or senior and ophthalmology advice. Not for use as a clinical record.</p>
+        <p>Pictures are teaching illustrations drawn for this app, not clinical photographs. Check drug doses in the current BNF. See <a href="sources.html" class="underline">Sources</a> for what each section is based on. | EM Evidence</p>
+        <button onclick="window.print()" class="no-print mt-2 px-4 py-1.5 rounded-full bg-slate-800 text-white text-xs font-semibold"><i class="fas fa-print mr-1"></i>Print this page</button>
+    </footer>
+</div>
+<script src="art.js"></script>
+<script>
+(function () {
+    var cases = [
+        { cat: 'red', art: ['eye', { injection: 'ciliary', haze: true, pupil: 14, pupilShape: 'oval' }],
+          title: 'Headache and vomiting after the cinema',
+          story: 'A 68-year-old woman has severe right-sided headache, vomiting and blurred vision that started during an evening at the cinema. She takes amitriptyline. Right VA 6/60, PH NI; left 6/9. The right eye is red with a hazy cornea and a fixed, mid-dilated pupil. It feels hard.',
+          q: 'What is the diagnosis and what do you do in the next 30 minutes?',
+          a: '<strong>Acute angle-closure glaucoma</strong>, triggered by dim light and an anticholinergic drug. Contact ophthalmology immediately. Give analgesia and an antiemetic, and acetazolamide 500 mg IV if no contraindication (sulphonamide allergy, low sodium or potassium, marked kidney or liver impairment). Pilocarpine and timolol as advised by ophthalmology. Measure the pressure if you can.',
+          link: 'red-eye.html#aacg' },
+        { cat: 'red', art: ['eye', { injection: 'ciliary', infiltrate: true }],
+          title: 'Contact lens wearer with a painful red eye',
+          story: 'A 24-year-old man wears monthly soft lenses and sometimes sleeps in them. His left eye has been red, painful and watering for 2 days. Left VA 6/18. There is a 2 mm white spot on the cornea that stains with fluorescein.',
+          q: 'What must you do, and what must you not do?',
+          a: '<strong>Microbial keratitis until proved otherwise.</strong> Same-day ophthalmology (corneal scrape before intensive antibiotics). Stop lens wear and keep the lenses and case for culture. Do not pad the eye and do not give steroid drops.',
+          link: 'red-eye.html#keratitis' },
+        { cat: 'red', art: ['eye', { injection: 'ciliary', pupil: 6, pupilShape: 'irregular' }],
+          title: 'Photophobia in a man with back pain',
+          story: 'A 32-year-old man with ankylosing spondylitis has a 2-day history of an aching red right eye. Light hurts the right eye even when you shine it into the left. VA R 6/12, L 6/6. There is redness around the cornea and the right pupil is small and slightly irregular. No staining.',
+          q: 'Likely diagnosis? Should you start steroid drops?',
+          a: '<strong>Acute anterior uveitis</strong>, which is associated with HLA-B27 disease. Refer for urgent ophthalmology review (same or next day as your local pathway sets out). <strong>Do not start steroid drops in the ED</strong>: ophthalmology will confirm the diagnosis on the slit lamp, exclude infection and usually prescribe steroid and dilating drops.',
+          link: 'red-eye.html#uveitis' },
+        { cat: 'red', art: ['eye', { blue: true, stain: 'dendrite' }],
+          title: 'A branching line in blue light',
+          story: 'A 41-year-old with a history of cold sores has a gritty, watering left eye. Fluorescein shows this pattern. The GP had suggested steroid drops for "allergy".',
+          q: 'What is this and why does the steroid matter?',
+          a: '<strong>Herpes simplex dendritic ulcer.</strong> Steroid drops can make herpes keratitis much worse, so never give them. Discuss with ophthalmology; epithelial disease is usually treated with a topical antiviral (aciclovir 3% ointment or ganciclovir 0.15% gel in the UK).',
+          link: 'red-eye.html#hsv' },
+        { cat: 'red', art: ['hzo', {}],
+          title: 'Rash on the forehead and the tip of the nose',
+          story: 'A 74-year-old man has had burning pain over the right forehead for 3 days and now has vesicles on the right forehead, upper lid and the side of the nose. The right eye is slightly red. VA R 6/9, L 6/6.',
+          q: 'What does the nose tell you, and what do you do?',
+          a: '<strong>Herpes zoster ophthalmicus with Hutchinson\'s sign</strong> (vesicles on the nose), which makes eye involvement more likely. Start an oral antiviral now (rash under 3 days; for aciclovir the licensed dose is 800 mg five times daily for 7 days, adjusted for kidney function). Examine with fluorescein and, because the eye is red, arrange same-day ophthalmology.',
+          link: 'red-eye.html#hzo' },
+        { cat: 'red', art: ['eye', { injection: 'ciliary', hypopyon: true, haze: 0.25, lidSwelling: true }],
+          title: 'Four days after cataract surgery',
+          story: 'An 80-year-old woman had right cataract surgery 4 days ago. Since yesterday the eye has become increasingly painful and red and her vision has dropped to hand movements. There is a level of white fluid in the anterior chamber.',
+          q: 'What is the diagnosis?',
+          a: '<strong>Post-operative endophthalmitis</strong> (typically days 3 to 5). Contact ophthalmology immediately: she needs samples from inside the eye and antibiotics injected into the eye.',
+          link: 'red-eye.html#endophthalmitis' },
+        { cat: 'loss', art: ['fundus', { preset: 'crao' }],
+          title: 'Sudden painless loss of vision on waking',
+          story: 'A 71-year-old man with atrial fibrillation (not anticoagulated) woke 90 minutes ago unable to see out of his right eye. No pain. Right VA: counting fingers at 30 cm, with a right RAPD. This is his fundus.',
+          q: 'What do you see, who do you call, and which blood test must not be forgotten?',
+          a: '<strong>Central retinal artery occlusion</strong>: pale retina with a cherry-red spot. Contact ophthalmology and the stroke team now (the UK stroke guideline advises joint management; follow your local CRAO pathway). Check <strong>ESR, CRP and full blood count</strong> and ask about GCA symptoms, because arteritic CRAO threatens the other eye. Do not let ocular massage or other unproven measures delay referral.',
+          link: 'vision-loss.html#crao' },
+        { cat: 'loss', art: ['fundus', { preset: 'aion-arteritic' }],
+          title: 'Jaw pain when chewing and blurred vision',
+          story: 'A 77-year-old woman has had a new headache for 3 weeks, scalp tenderness when brushing her hair, and pain in her jaw when chewing. This morning her right vision became blurred. Right VA 6/36 with a right RAPD. CRP 64.',
+          q: 'What treatment do you start, and how fast?',
+          a: '<strong>Giant cell arteritis with visual loss</strong> (arteritic ischaemic optic neuropathy). BSR 2020: methylprednisolone 500 mg to 1 g IV daily for up to 3 days, and an ophthalmologist the same calendar day. Do not wait for ultrasound or biopsy, but arrange them through the fast-track pathway.',
+          link: 'vision-loss.html#gca' },
+        { cat: 'loss', art: ['fields', { type: 'curtain-right' }],
+          title: 'Flashes, floaters and a shadow',
+          story: 'A 58-year-old short-sighted man noticed flashing lights and a shower of black dots in his right eye yesterday. Today there is a grey shadow coming down from the top of his vision. Right VA 6/9.',
+          q: 'Diagnosis and urgency?',
+          a: '<strong>Retinal detachment</strong> (the shadow from above means the lower retina is detached). Refer immediately; acuity of 6/9 suggests the macula may still be attached, which makes surgery more urgent, not less. If he had only flashes and floaters with normal fields, he would still need an urgent dilated examination, because about 15% of such eyes have a tear.',
+          link: 'vision-loss.html#rd' },
+        { cat: 'neuro', art: ['fields', { type: 'central-right' }],
+          title: 'Pain on moving the eye',
+          story: 'A 27-year-old woman has 4 days of worsening blurred vision in her right eye and pain when she moves it. Right VA 6/24, red looks "washed out" in that eye, and there is a right RAPD. The disc looks normal.',
+          q: 'What is the likely diagnosis, and does she need steroids in the ED?',
+          a: '<strong>Typical optic neuritis.</strong> Urgent ophthalmology or neuro-ophthalmology review and MRI. Steroids are not routinely started in the ED: they speed recovery but have not been shown to improve long-term vision. Atypical features (both eyes, no pain, very severe loss, no recovery) need same-day specialist input.',
+          link: 'vision-loss.html#on' },
+        { cat: 'neuro', art: ['palsy', { type: 'third' }],
+          title: 'Drooping eyelid and double vision with headache',
+          story: 'A 52-year-old woman has a severe headache behind the right eye and double vision since this morning. The right lid droops, the right eye rests down and out, and the right pupil is 6 mm and does not react.',
+          q: 'What are you worried about?',
+          a: '<strong>Painful, pupil-involving third nerve palsy</strong>: a posterior communicating artery aneurysm until proved otherwise. Emergency CT or MR angiography and neurosurgical referral if confirmed.',
+          link: 'exam.html#movements' },
+        { cat: 'neuro', art: ['fundus', { preset: 'papilloedema' }],
+          title: 'Headache and greying-out of vision',
+          story: 'A 26-year-old woman with a BMI of 38 has 6 weeks of headache, worse lying down, and brief greying-out of her vision when she stands. Acuity is 6/6 in both eyes. Both discs look like this.',
+          q: 'What is the finding and what happens next?',
+          a: '<strong>Bilateral papilloedema.</strong> Raised intracranial pressure until proved otherwise: senior review and urgent imaging, including venous imaging to exclude venous sinus thrombosis. Idiopathic intracranial hypertension is likely but is a diagnosis of exclusion. Normal acuity does not mean the optic nerves are safe. Do not dilate if she needs neurological observations.',
+          link: 'vision-loss.html#papilloedema' }
+    ];
+    var labels = { red: 'Red eye', loss: 'Vision loss', neuro: 'Neuro-ophthalmology' };
+    var list = document.getElementById('caseList');
+    list.innerHTML = cases.map(function (c, i) {
+        return '<article class="case rounded-xl border border-gray-200 overflow-hidden" data-cat="' + c.cat + '">' +
+            '<div class="grid grid-cols-1 md:grid-cols-3">' +
+            '<div class="bg-slate-50 p-3 flex items-center justify-center"><div class="w-full case-art" data-i="' + i + '"></div></div>' +
+            '<div class="md:col-span-2 p-4 text-xs md:text-sm text-gray-700">' +
+            '<p class="text-[10px] uppercase tracking-wider font-bold text-nhs-blue">Case ' + (i + 1) + ' · ' + labels[c.cat] + '</p>' +
+            '<h3 class="font-bold text-base text-slate-900 mb-1">' + c.title + '</h3>' +
+            '<p>' + c.story + '</p>' +
+            '<p class="mt-2 font-semibold text-slate-900"><i class="fas fa-circle-question text-nhs-blue mr-1"></i>' + c.q + '</p>' +
+            '<details class="mt-2 rounded-lg border border-blue-100 bg-blue-50/60"><summary class="px-3 py-2 font-semibold text-nhs-darkblue flex items-center justify-between">Reveal the answer<i class="fas fa-chevron-right chev transition-transform"></i></summary>' +
+            '<div class="px-3 pb-3"><p>' + c.a + '</p><a class="inline-block mt-2 underline text-nhs-blue" href="' + c.link + '">Read the section</a></div></details>' +
+            '</div></div></article>';
+    }).join('');
+    document.querySelectorAll('.case-art').forEach(function (el) {
+        var c = cases[+el.getAttribute('data-i')];
+        el.setAttribute('data-art', c.art[0]);
+        el.setAttribute('data-opts', JSON.stringify(c.art[1]));
+    });
+    window.EyeArt.renderAll(list);
+    document.getElementById('caseFilter').addEventListener('click', function (e) {
+        var b = e.target.closest('button'); if (!b) return;
+        this.querySelectorAll('button').forEach(function (x) { x.className = 'px-3 py-1 rounded-full bg-gray-200 font-semibold'; });
+        b.className = 'px-3 py-1 rounded-full bg-nhs-blue text-white font-semibold';
+        var f = b.getAttribute('data-f');
+        document.querySelectorAll('.case').forEach(function (a) { a.style.display = (f === 'all' || a.getAttribute('data-cat') === f) ? '' : 'none'; });
+    });
+})();
+</script>
+
+<script src="sw-register.js"></script>
+</body>
+</html>

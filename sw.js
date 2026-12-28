@@ -3,11 +3,20 @@
 // always gets the latest version; the cached copy is only used when the network fails
 // or takes more than a few seconds. Fonts and libraries from other sites are served
 // from the cache and refreshed in the background.
-const CACHE = 'visual-acuity-testing-v2'
+const CACHE = 'visual-acuity-testing-v3'
 const PRECACHE = [
   "./",
   "index.html",
+  "exam.html",
+  "acuity.html",
+  "fundoscopy.html",
+  "red-eye.html",
+  "vision-loss.html",
+  "cases.html",
+  "sources.html",
   "tailwind.bundle.css",
+  "app.css",
+  "art.js",
   "manifest.webmanifest",
   "icons/icon-192.png",
   "icons/icon-512.png",

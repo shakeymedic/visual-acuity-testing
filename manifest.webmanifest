@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Visual Acuity Screen",
-  "short_name": "Acuity",
-  "description": "Teaching guide for Emergency Department clinicians: how to test, interpret and document visual acuity.",
+  "name": "Eye Exam in the ED",
+  "short_name": "Eye Exam",
+  "description": "Educational aid for Emergency Department clinicians: a complete eye examination, fundoscopy and dilating drops, red eye and vision loss emergencies, visual acuity and worked cases.",
   "lang": "en-GB",
   "dir": "ltr",
   "start_url": "./",

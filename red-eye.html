@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The red eye – Eye Exam in the ED – EM Evidence</title>
+    <meta name="description" content="Non-traumatic red eye in the Emergency Department: triage questions, redness patterns, and illustrated guides to angle closure, keratitis, endophthalmitis, uveitis, herpes, shingles, scleritis and cellulitis.">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="tailwind.bundle.css">
+    <link rel="stylesheet" href="app.css">
+    <!-- Install as an app (PWA) -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#0891b2">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-title" content="Eye Exam">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+</head>
+<body class="bg-gray-100 min-h-screen p-2 md:p-8 flex justify-center items-start text-slate-800">
+
+<div class="max-w-6xl w-full bg-white shadow-2xl rounded-xl overflow-hidden border border-gray-200">
+
+    <header class="bg-slate-900 text-white p-4 flex items-center justify-between gap-3 border-b-4 border-nhs-blue">
+        <a href="index.html" class="flex items-center gap-3">
+            <img src="https://raw.githubusercontent.com/shakeymedic/wmem/main/emevidence_logo.png" alt="EM Evidence logo" class="h-12 w-auto">
+            <div>
+                <p class="text-[11px] uppercase tracking-wider text-blue-300 font-semibold">Eye Exam in the ED</p>
+                <h1 class="text-lg md:text-2xl font-extrabold tracking-tight leading-tight">The red eye</h1>
+                <p class="text-blue-200 font-medium text-xs md:text-sm">Spot the dangerous red eye</p>
+            </div>
+        </a>
+        <div class="hidden sm:block text-right">
+            <div class="inline-block bg-nhs-blue px-3 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider">Educational aid · UK practice</div>
+        </div>
+    </header>
+
+    <nav class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-gray-200" aria-label="Sections of the app">
+        <ul class="flex gap-1 overflow-x-auto px-2 py-2 text-xs font-semibold whitespace-nowrap"><li><a href="index.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-house mr-1 opacity-70"></i>Home</a></li><li><a href="exam.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-list-check mr-1 opacity-70"></i>Eye exam</a></li><li><a href="acuity.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-eye mr-1 opacity-70"></i>Visual acuity</a></li><li><a href="fundoscopy.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-circle-dot mr-1 opacity-70"></i>Fundoscopy &amp; drops</a></li><li><a href="red-eye.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700" aria-current="page"><i class="fas fa-droplet mr-1 opacity-70"></i>Red eye</a></li><li><a href="vision-loss.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-eye-slash mr-1 opacity-70"></i>Vision loss</a></li><li><a href="cases.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-user-doctor mr-1 opacity-70"></i>Cases</a></li><li><a href="sources.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-book mr-1 opacity-70"></i>Sources</a></li></ul>
+    </nav>
+
+    <section id="triage" class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-3"><i class="fas fa-traffic-light text-nhs-blue"></i> Is this red eye dangerous? Five questions</h2>
+        <div class="grid grid-cols-1 lg:grid-cols-5 gap-4">
+            <ol class="lg:col-span-3 space-y-2 text-xs md:text-sm text-gray-700">
+                <li class="flex gap-3 p-2.5 bg-red-50 rounded border border-red-100"><span class="font-bold text-red-700 w-5 shrink-0">1</span><span><strong>Is the vision reduced?</strong> Check acuity in each eye with a pinhole. Reduced acuity that does not improve with pinhole is a red flag.</span></li>
+                <li class="flex gap-3 p-2.5 bg-red-50 rounded border border-red-100"><span class="font-bold text-red-700 w-5 shrink-0">2</span><span><strong>Is it painful, or is there photophobia?</strong> Itch and grittiness are reassuring; a deep ache, or pain in bright light, is not.</span></li>
+                <li class="flex gap-3 p-2.5 bg-red-50 rounded border border-red-100"><span class="font-bold text-red-700 w-5 shrink-0">3</span><span><strong>Is the pupil abnormal?</strong> Fixed and mid-dilated (angle closure), small or irregular (uveitis).</span></li>
+                <li class="flex gap-3 p-2.5 bg-red-50 rounded border border-red-100"><span class="font-bold text-red-700 w-5 shrink-0">4</span><span><strong>Is the cornea abnormal?</strong> Hazy, a white spot, or staining with fluorescein.</span></li>
+                <li class="flex gap-3 p-2.5 bg-red-50 rounded border border-red-100"><span class="font-bold text-red-700 w-5 shrink-0">5</span><span><strong>Is there a high-risk story?</strong> Contact lenses, recent eye surgery or injection, trauma or chemicals, a newborn baby, shingles near the eye, or an unwell patient.</span></li>
+            </ol>
+            <div class="lg:col-span-2 p-4 rounded-lg bg-slate-900 text-white text-xs md:text-sm">
+                <p class="font-bold text-yellow-300 mb-1">Any "yes" = discuss with ophthalmology</p>
+                <p class="text-slate-200">If all five answers are no, the cause is usually conjunctivitis, a subconjunctival haemorrhage, episcleritis, dry eye or blepharitis, which can be managed by the ED, GP or community optometrist.</p>
+                <p class="text-slate-400 mt-2">RCEMLearning: altered vision, pain and photophobia all suggest a more serious cause; refer any keratitis, uveitis or suspected angle closure urgently; have a very low threshold in contact lens wearers.</p>
+            </div>
+        </div>
+        <div class="mt-4 flex flex-wrap gap-2 text-[11px] items-center">
+            <span class="font-semibold text-gray-600 mr-1">Urgency labels used in this app:</span>
+            <span class="badge badge-now">Immediate</span><span class="text-gray-600">contact ophthalmology now</span>
+            <span class="badge badge-same">Same day</span><span class="text-gray-600">seen by ophthalmology today</span>
+            <span class="badge badge-urgent">Urgent</span><span class="text-gray-600">within about 24 hours or as local pathway</span>
+            <span class="badge badge-routine">Routine</span><span class="text-gray-600">GP, optometrist or clinic</span>
+        </div>
+        <p class="src mt-1">The labels are a teaching guide based on the sources for each condition. Local eye services set their own pathways: follow them.</p>
+    </section>
+
+    <section id="patterns" class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-1"><i class="fas fa-palette text-nhs-blue"></i> Where is the redness? Patterns that point to the cause</h2>
+        <p class="text-xs text-gray-500 mb-3">RCEMLearning: "The distribution of redness in the eye is a useful sign."</p>
+        <div class="grid grid-cols-2 lg:grid-cols-5 gap-3">
+            <figure class="fig"><div data-art="eye" data-opts='{"injection":"diffuse","discharge":true}'></div><figcaption><strong>All over, worst at the edges:</strong> conjunctivitis. The area next to the cornea is relatively spared.</figcaption></figure>
+            <figure class="fig"><div data-art="eye" data-opts='{"injection":"ciliary","pupil":7}'></div><figcaption><strong>Ring around the cornea (ciliary flush):</strong> keratitis, anterior uveitis or angle closure. Take it seriously.</figcaption></figure>
+            <figure class="fig"><div data-art="eye" data-opts='{"injection":"sectoral"}'></div><figcaption><strong>One segment, bright red:</strong> episcleritis (mild ache, vision normal).</figcaption></figure>
+            <figure class="fig"><div data-art="eye" data-opts='{"injection":"violaceous","nodule":true}'></div><figcaption><strong>Deep purple-red, very tender:</strong> scleritis (severe pain, may wake them at night).</figcaption></figure>
+            <figure class="fig"><div data-art="eye" data-opts='{"subconj":true}'></div><figcaption><strong>Flat sheet of blood, no pain:</strong> subconjunctival haemorrhage.</figcaption></figure>
+        </div>
+        <p class="illus-note mt-2">Illustrations, not clinical photographs.</p>
+    </section>
+
+    <section class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-3"><i class="fas fa-layer-group text-nhs-blue"></i> The conditions</h2>
+        <div class="flex flex-wrap gap-2 text-xs mb-4 no-print">
+            <a href="#aacg" class="px-3 py-1 rounded-full bg-red-100 text-red-800 font-semibold">Acute angle closure</a>
+            <a href="#keratitis" class="px-3 py-1 rounded-full bg-red-100 text-red-800 font-semibold">Microbial keratitis</a>
+            <a href="#endophthalmitis" class="px-3 py-1 rounded-full bg-red-100 text-red-800 font-semibold">Endophthalmitis</a>
+            <a href="#orbital" class="px-3 py-1 rounded-full bg-red-100 text-red-800 font-semibold">Orbital cellulitis</a>
+            <a href="#uveitis" class="px-3 py-1 rounded-full bg-orange-100 text-orange-800 font-semibold">Anterior uveitis</a>
+            <a href="#hsv" class="px-3 py-1 rounded-full bg-orange-100 text-orange-800 font-semibold">Herpes simplex keratitis</a>
+            <a href="#hzo" class="px-3 py-1 rounded-full bg-orange-100 text-orange-800 font-semibold">Shingles near the eye</a>
+            <a href="#scleritis" class="px-3 py-1 rounded-full bg-orange-100 text-orange-800 font-semibold">Scleritis and episcleritis</a>
+            <a href="#conjunctivitis" class="px-3 py-1 rounded-full bg-green-100 text-green-800 font-semibold">Conjunctivitis</a>
+            <a href="#subconj" class="px-3 py-1 rounded-full bg-green-100 text-green-800 font-semibold">Subconjunctival haemorrhage</a>
+            <a href="#children" class="px-3 py-1 rounded-full bg-slate-100 text-slate-800 font-semibold">Babies and children</a>
+        </div>
+
+        <!-- AACG -->
+        <article id="aacg" class="anchor rounded-xl border-2 border-red-200 overflow-hidden mb-6">
+            <header class="bg-red-50 px-4 py-2 flex flex-wrap items-center justify-between gap-2"><h3 class="font-bold text-red-900">Acute angle-closure glaucoma</h3><span class="badge badge-now">Immediate</span></header>
+            <div class="p-4 grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs md:text-sm text-gray-700">
+                <figure class="fig"><div data-art="eye" data-opts='{"injection":"ciliary","haze":true,"pupil":14,"pupilShape":"oval"}'></div><figcaption>Red eye, hazy cornea, fixed mid-dilated oval pupil. <span class="illus-note">Illustration.</span></figcaption></figure>
+                <div>
+                    <p class="font-bold mb-1">Recognise it</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Severe eye pain and headache, blurred vision, haloes around lights, nausea and vomiting.</li>
+                        <li>Red eye, hazy cornea, fixed mid-dilated pupil, eye feels hard; pressure often 40 to 80 mmHg.</li>
+                        <li>Typically older, long-sighted people; often starts in dim light or after a drug with anticholinergic or adrenergic effects.</li>
+                        <li><strong>Commonly missed</strong> when headache, vomiting or abdominal pain dominate, or when the patient cannot give a clear history (dementia, learning disability).</li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="font-bold mb-1">ED actions while you contact ophthalmology</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Analgesia and an antiemetic.</li>
+                        <li><strong>Acetazolamide 500 mg IV</strong> (RCEMLearning). Not if allergic to sulphonamides, or with low sodium or potassium, or marked kidney or liver impairment (SmPC).</li>
+                        <li><strong>Pilocarpine 1% or 2%</strong> to constrict the pupil. RCEMLearning suggests starting it about an hour after the other measures, because the ischaemic iris may not respond at first.</li>
+                        <li><strong>Timolol 0.5%</strong>, 1 drop, is often added on ophthalmology advice. Avoid in asthma, COPD, bradycardia or heart block.</li>
+                        <li>Definitive treatment is laser iridotomy by ophthalmology; the other eye is often treated too.</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="src px-4 pb-3">RCEMLearning Atraumatic Red Eye (2023) and Sudden Visual Loss (2024); RCEMLearning 24 Hour Ophthalmic Emergencies part 1 (2025); Emergency Medicine Cases episode 9; acetazolamide and Timoptol SmPCs. Doses: check the BNF.</p>
+        </article>
+
+        <!-- Microbial keratitis -->
+        <article id="keratitis" class="anchor rounded-xl border-2 border-red-200 overflow-hidden mb-6">
+            <header class="bg-red-50 px-4 py-2 flex flex-wrap items-center justify-between gap-2"><h3 class="font-bold text-red-900">Microbial keratitis (corneal infection), especially in contact lens wearers</h3><span class="badge badge-same">Same day</span></header>
+            <div class="p-4 grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs md:text-sm text-gray-700">
+                <div class="grid grid-cols-2 gap-2">
+                    <figure class="fig"><div data-art="eye" data-opts='{"injection":"ciliary","infiltrate":true}'></div><figcaption>White infiltrate. <span class="illus-note">Illustration.</span></figcaption></figure>
+                    <figure class="fig"><div data-art="eye" data-opts='{"blue":true,"stain":"ulcer"}'></div><figcaption>Staining over it. <span class="illus-note">Illustration.</span></figcaption></figure>
+                </div>
+                <div>
+                    <p class="font-bold mb-1">Recognise it</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Painful red eye, photophobia, watering, blurred vision.</li>
+                        <li>A round white spot in the cornea with an overlying staining defect; sometimes a hypopyon.</li>
+                        <li>Contact lens wear (especially sleeping or swimming in lenses), trauma, or previous herpes.</li>
+                        <li><strong>Acanthamoeba</strong> keratitis can look mild at first and is easily missed. Pain may seem out of proportion to the signs.</li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="font-bold mb-1">ED actions</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Same-day ophthalmology. Corneal scrapes for culture are usually taken before intensive antibiotic drops are started.</li>
+                        <li>Stop contact lens wear. Ask the patient to bring the lenses and case, which can be cultured.</li>
+                        <li>Do not pad the eye and do not start steroid drops.</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="src px-4 pb-3">RCEMLearning 24 Hour Ophthalmic Emergencies part 1 (2025): "a very low threshold to refer patients who wear contact lenses who present with a red eye"; Emergency Medicine Cases episode 9 (corneal ulcer over 1 mm needs prompt ophthalmology).</p>
+        </article>
+
+        <!-- Endophthalmitis -->
+        <article id="endophthalmitis" class="anchor rounded-xl border-2 border-red-200 overflow-hidden mb-6">
+            <header class="bg-red-50 px-4 py-2 flex flex-wrap items-center justify-between gap-2"><h3 class="font-bold text-red-900">Endophthalmitis</h3><span class="badge badge-now">Immediate</span></header>
+            <div class="p-4 grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs md:text-sm text-gray-700">
+                <figure class="fig"><div data-art="eye" data-opts='{"injection":"ciliary","hypopyon":true,"haze":0.25,"lidSwelling":true}'></div><figcaption>Red eye, hazy cornea, hypopyon. <span class="illus-note">Illustration.</span></figcaption></figure>
+                <div>
+                    <p class="font-bold mb-1">Recognise it</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Infection inside the eye, usually after surgery (cataract) or an injection into the eye, or after penetrating trauma.</li>
+                        <li>After surgery it typically appears within the first 2 weeks, most often days 3 to 5.</li>
+                        <li>Rapidly worsening pain, redness, falling vision, swollen lids, hypopyon.</li>
+                        <li>Rarely it spreads from the bloodstream in a septic patient (endogenous).</li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="font-bold mb-1">ED actions</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>Any painful red eye after recent eye surgery or injection is endophthalmitis until proved otherwise.</strong> Contact ophthalmology now.</li>
+                        <li>Treatment is by ophthalmology: samples from inside the eye and antibiotics injected into the eye.</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="src px-4 pb-3">RCEMLearning 24 Hour Ophthalmic Emergencies part 1 (2025).</p>
+        </article>
+
+        <!-- Orbital cellulitis -->
+        <article id="orbital" class="anchor rounded-xl border-2 border-red-200 overflow-hidden mb-6">
+            <header class="bg-red-50 px-4 py-2 flex flex-wrap items-center justify-between gap-2"><h3 class="font-bold text-red-900">Orbital cellulitis versus preseptal cellulitis</h3><span class="badge badge-now">Immediate if orbital</span></header>
+            <div class="p-4 grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs md:text-sm text-gray-700">
+                <figure class="fig"><div data-art="eye" data-opts='{"injection":"diffuse","lidSwelling":true,"chemosis":true}'></div><figcaption>Swollen lid with chemosis. <span class="illus-note">Illustration.</span></figcaption></figure>
+                <div class="lg:col-span-2">
+                    <div class="overflow-x-auto">
+                    <table class="w-full text-xs md:text-sm">
+                        <thead class="bg-slate-100 text-left"><tr><th class="p-2">Finding</th><th class="p-2">Preseptal</th><th class="p-2">Orbital</th></tr></thead>
+                        <tbody class="divide-y divide-gray-100">
+                            <tr><td class="p-2">Red, swollen lid</td><td class="p-2">Common</td><td class="p-2">Common</td></tr>
+                            <tr><td class="p-2">Chemosis</td><td class="p-2">Rare</td><td class="p-2">Common</td></tr>
+                            <tr><td class="p-2">Proptosis</td><td class="p-2">No</td><td class="p-2 font-semibold text-red-700">Common</td></tr>
+                            <tr><td class="p-2">Pain on eye movement</td><td class="p-2">Rare</td><td class="p-2 font-semibold text-red-700">Common</td></tr>
+                            <tr><td class="p-2">Restricted movement or double vision</td><td class="p-2">No</td><td class="p-2 font-semibold text-red-700">Later sign</td></tr>
+                            <tr><td class="p-2">Reduced acuity, RAPD, reduced colour vision</td><td class="p-2">No</td><td class="p-2 font-semibold text-red-700">Late sign</td></tr>
+                        </tbody>
+                    </table>
+                    </div>
+                    <p class="mt-2">Orbital cellulitis usually spreads from the ethmoid sinuses. If any orbital sign is present: IV antibiotics as per local guideline, contrast CT of the orbits and sinuses, and urgent ophthalmology and ENT (and paediatrics for children). Examine acuity, pupils and movements repeatedly.</p>
+                </div>
+            </div>
+            <p class="src px-4 pb-3">RCEMLearning Eye Infections (reviewed 2024).</p>
+        </article>
+
+        <!-- Uveitis -->
+        <article id="uveitis" class="anchor rounded-xl border-2 border-orange-200 overflow-hidden mb-6">
+            <header class="bg-orange-50 px-4 py-2 flex flex-wrap items-center justify-between gap-2"><h3 class="font-bold text-orange-900">Acute anterior uveitis (iritis)</h3><span class="badge badge-same">Same day or next day</span></header>
+            <div class="p-4 grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs md:text-sm text-gray-700">
+                <figure class="fig"><div data-art="eye" data-opts='{"injection":"ciliary","pupil":6,"pupilShape":"irregular","hypopyon":true}'></div><figcaption>Ciliary flush, small irregular pupil, hypopyon in a severe case. <span class="illus-note">Illustration.</span></figcaption></figure>
+                <div>
+                    <p class="font-bold mb-1">Recognise it</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Deep ache, photophobia (including light shone in the other eye), blurred vision, watering. Usually one eye.</li>
+                        <li>Ciliary flush; small or irregular pupil; cells and flare on slit lamp; keratic precipitates; hypopyon if severe. A normal-looking pupil does not rule it out.</li>
+                        <li>Linked with HLA-B27 conditions (ankylosing spondylitis, reactive arthritis), inflammatory bowel disease, sarcoidosis and herpes. Ask about back, joint, bowel and skin symptoms and previous attacks.</li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="font-bold mb-1">ED actions</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Refer for urgent ophthalmology review (Emergency Medicine Cases suggests within 24 hours; local pathways vary).</li>
+                        <li><strong>Do not start steroid drops</strong> without ophthalmology: they can worsen an infection that mimics uveitis, such as herpes or keratitis.</li>
+                        <li>Ophthalmology usually treats with steroid drops plus a dilating drop to ease pain and stop the iris sticking to the lens.</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="src px-4 pb-3">RCEMLearning Atraumatic Red Eye (2023); RCEMLearning 24 Hour Ophthalmic Emergencies part 1 (2025); Emergency Medicine Cases episode 9.</p>
+        </article>
+
+        <!-- HSV -->
+        <article id="hsv" class="anchor rounded-xl border-2 border-orange-200 overflow-hidden mb-6">
+            <header class="bg-orange-50 px-4 py-2 flex flex-wrap items-center justify-between gap-2"><h3 class="font-bold text-orange-900">Herpes simplex keratitis</h3><span class="badge badge-same">Same day or next day</span></header>
+            <div class="p-4 grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs md:text-sm text-gray-700">
+                <figure class="fig"><div data-art="eye" data-opts='{"blue":true,"stain":"dendrite"}'></div><figcaption>Dendritic ulcer: branching, with bulbs at the ends. <span class="illus-note">Illustration.</span></figcaption></figure>
+                <div>
+                    <p class="font-bold mb-1">Recognise it</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Red, watery, gritty or painful eye, photophobia, sometimes a history of cold sores or previous attacks.</li>
+                        <li>Fluorescein shows a branching (dendritic) ulcer. Deeper disease causes corneal haze.</li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="font-bold mb-1">ED actions</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>Never give steroid drops.</strong></li>
+                        <li>Discuss with ophthalmology for review. Epithelial disease is usually treated with a topical antiviral (in the UK, aciclovir 3% eye ointment or ganciclovir 0.15% eye gel), deeper disease by ophthalmology with oral antivirals and sometimes steroids under their care.</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="src px-4 pb-3">RCEMLearning 24 Hour Ophthalmic Emergencies part 1 (2025); RCEMLearning Atraumatic Red Eye (all keratitis needs ophthalmology review). Product availability: emc (aciclovir 30 mg/g eye ointment; Virgan 0.15% eye gel).</p>
+        </article>
+
+        <!-- HZO -->
+        <article id="hzo" class="anchor rounded-xl border-2 border-orange-200 overflow-hidden mb-6">
+            <header class="bg-orange-50 px-4 py-2 flex flex-wrap items-center justify-between gap-2"><h3 class="font-bold text-orange-900">Shingles near the eye (herpes zoster ophthalmicus)</h3><span class="badge badge-same">Same day if the eye is involved</span></header>
+            <div class="p-4 grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs md:text-sm text-gray-700">
+                <figure class="fig"><div data-art="hzo"></div><figcaption>Rash in the ophthalmic division; vesicles on the side or tip of the nose (Hutchinson's sign) mean the eye is more likely to be involved. <span class="illus-note">Illustration.</span></figcaption></figure>
+                <div>
+                    <p class="font-bold mb-1">Recognise it</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Painful vesicular rash on one side of the forehead, upper lid and scalp, stopping at the midline. Pain or tingling may come a few days before the rash.</li>
+                        <li>Eye involvement: red eye, reduced vision, photophobia, corneal staining (pseudodendrites), uveitis.</li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="font-bold mb-1">ED actions</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Oral antiviral, ideally started within 3 days of the rash appearing. For aciclovir, the licensed dose for shingles is 800 mg five times a day for 7 days (adjust in kidney impairment; check the BNF).</li>
+                        <li>Examine the eye carefully, including fluorescein. Same-day ophthalmology if there is any eye involvement; otherwise arrange follow-up because eye signs can appear later.</li>
+                        <li>Consider whether the patient is immunosuppressed.</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="src px-4 pb-3">RCEMLearning 24 Hour Ophthalmic Emergencies part 1 (2025): specialist review and systemic antivirals. Aciclovir dose: aciclovir SmPC. <strong>Not yet checked against NICE CKS (shingles)</strong>, which can only be read from the UK: see <a href="sources.html#tocheck" class="underline">Sources</a>.</p>
+        </article>
+
+        <!-- Scleritis -->
+        <article id="scleritis" class="anchor rounded-xl border-2 border-orange-200 overflow-hidden mb-6">
+            <header class="bg-orange-50 px-4 py-2 flex flex-wrap items-center justify-between gap-2"><h3 class="font-bold text-orange-900">Scleritis and episcleritis</h3><span><span class="badge badge-same">Scleritis: same day</span> <span class="badge badge-routine">Episcleritis: routine</span></span></header>
+            <div class="p-4 grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs md:text-sm text-gray-700">
+                <div class="grid grid-cols-2 gap-2">
+                    <figure class="fig"><div data-art="eye" data-opts='{"injection":"sectoral"}'></div><figcaption>Episcleritis. <span class="illus-note">Illustration.</span></figcaption></figure>
+                    <figure class="fig"><div data-art="eye" data-opts='{"injection":"violaceous","nodule":true}'></div><figcaption>Scleritis. <span class="illus-note">Illustration.</span></figcaption></figure>
+                </div>
+                <div>
+                    <p class="font-bold mb-1">Telling them apart</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>Episcleritis:</strong> irritation rather than pain, normal vision, bright red segment. Self-limiting; a topical NSAID can ease discomfort.</li>
+                        <li><strong>Scleritis:</strong> severe, deep, boring pain, often worse at night and on eye movement; tender eye; bluish-purple colour; vision may fall. Associated with rheumatoid arthritis and vasculitis in 30 to 50%.</li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="font-bold mb-1">The phenylephrine test</p>
+                    <p>A drop of phenylephrine 2.5% blanches the superficial vessels of episcleritis within about 5 minutes. Redness that persists suggests scleritis. Scleritis can thin and perforate the globe, so refer urgently (RCEMLearning).</p>
+                </div>
+            </div>
+            <p class="src px-4 pb-3">RCEMLearning Atraumatic Red Eye (2023).</p>
+        </article>
+
+        <!-- Conjunctivitis -->
+        <article id="conjunctivitis" class="anchor rounded-xl border-2 border-green-200 overflow-hidden mb-6">
+            <header class="bg-green-50 px-4 py-2 flex flex-wrap items-center justify-between gap-2"><h3 class="font-bold text-green-900">Conjunctivitis</h3><span class="badge badge-routine">Usually routine</span></header>
+            <div class="p-4 grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs md:text-sm text-gray-700">
+                <figure class="fig"><div data-art="eye" data-opts='{"injection":"diffuse","discharge":true}'></div><figcaption>Diffuse redness, discharge, normal cornea and pupil. <span class="illus-note">Illustration.</span></figcaption></figure>
+                <div>
+                    <p class="font-bold mb-1">Bacterial or viral?</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>You cannot reliably tell them apart clinically. Morning stickiness favours bacterial; itch and previous episodes favour viral.</li>
+                        <li>Viral (usually adenovirus) spreads easily: hand hygiene, own towels.</li>
+                        <li>Allergic: itch, watering, both eyes, other atopy. Avoid the trigger, cool compresses, antihistamine if severe.</li>
+                        <li>Almost two-thirds of infective cases settle within 5 days without antibiotics.</li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="font-bold mb-1">Antibiotic drops (for example chloramphenicol)</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>Usually give:</strong> purulent discharge with discomfort; contact lens wearers; dry eye or corneal disease; healthcare settings (care homes, neonatal or critical care units); children at nursery.</li>
+                        <li><strong>Delayed or none:</strong> mild symptoms in a well-informed patient.</li>
+                        <li><strong>Think again</strong> if vision is reduced, pain is severe, the cornea stains, or there is no improvement: it may not be conjunctivitis.</li>
+                        <li><strong>Very purulent, rapidly reaccumulating discharge in an adult</strong>, or genital symptoms: consider gonococcal or chlamydial infection; swab and refer.</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="src px-4 pb-3">RCEMLearning Atraumatic Red Eye (2023), including its antibiotic decision list; Emergency Medicine Cases episode 9. <strong>Not yet checked against NICE CKS (conjunctivitis, infective).</strong></p>
+        </article>
+
+        <!-- Subconj -->
+        <article id="subconj" class="anchor rounded-xl border-2 border-green-200 overflow-hidden mb-6">
+            <header class="bg-green-50 px-4 py-2 flex flex-wrap items-center justify-between gap-2"><h3 class="font-bold text-green-900">Subconjunctival haemorrhage</h3><span class="badge badge-routine">Routine</span></header>
+            <div class="p-4 grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs md:text-sm text-gray-700">
+                <figure class="fig"><div data-art="eye" data-opts='{"subconj":true}'></div><figcaption>Flat, bright red, painless, vision normal. <span class="illus-note">Illustration.</span></figcaption></figure>
+                <div class="lg:col-span-2">
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Often after coughing, straining or minor trauma. Vision, pupil and cornea are normal.</li>
+                        <li>Check <strong>blood pressure</strong>, and the <strong>INR</strong> if they take warfarin. Ask about other bleeding.</li>
+                        <li>After significant trauma, a haemorrhage whose back edge you cannot see may come from an orbital fracture or a globe injury: examine fully.</li>
+                        <li>Reassure: it usually clears in 2 to 3 weeks, changing colour like a bruise.</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="src px-4 pb-3">RCEMLearning Atraumatic Red Eye (2023).</p>
+        </article>
+
+        <!-- Children -->
+        <article id="children" class="anchor rounded-xl border-2 border-slate-200 overflow-hidden">
+            <header class="bg-slate-50 px-4 py-2 flex flex-wrap items-center justify-between gap-2"><h3 class="font-bold text-slate-900">Babies and children</h3></header>
+            <div class="p-4 grid grid-cols-1 md:grid-cols-3 gap-4 text-xs md:text-sm text-gray-700">
+                <div><p class="font-bold mb-1">Sticky or red eyes in a newborn <span class="badge badge-same">Same day</span></p><p>Conjunctivitis in the first weeks of life can be gonococcal or chlamydial (ophthalmia neonatorum). Swab and discuss urgently with paediatrics and ophthalmology; gonococcal infection can damage the cornea quickly. Simple sticky eyes from a blocked tear duct, with a white eye, are common and benign.</p></div>
+                <div><p class="font-bold mb-1">Red eyes with fever for 5 days or more</p><p>NICE NG143: assess for <strong>Kawasaki disease</strong> in children with fever lasting 5 days or longer. Features include both eyes red <strong>without discharge</strong>, red cracked lips or strawberry tongue, swollen red hands and feet, rash and neck lymph nodes.</p></div>
+                <div><p class="font-bold mb-1">Swollen eyelid with fever <span class="badge badge-now">Immediate if orbital signs</span></p><p>Preseptal cellulitis is common in children, but check for proptosis, painful or restricted movements and reduced vision, which mean orbital cellulitis (see above).</p></div>
+            </div>
+            <p class="src px-4 pb-3">NICE NG143 Fever in under 5s (recommendations 1.2.14 and 1.2.25); RCEMLearning Atraumatic Red Eye; RCEMLearning Eye Infections.</p>
+        </article>
+    </section>
+
+    <section class="p-4 md:p-8">
+        <div class="p-4 rounded-lg border border-gray-200 bg-gray-50 text-xs md:text-sm text-gray-700">
+            <p class="font-bold mb-1">Other causes of a red eye you will see</p>
+            <p>Corneal abrasions and foreign bodies, UV keratitis ("arc eye"), dry eye, blepharitis, styes and chalazia, and chemical injury (irrigate first). Trauma is outside the scope of this app.</p>
+        </div>
+        <a href="vision-loss.html" class="inline-flex items-center gap-2 mt-4 px-4 py-2 rounded-full bg-nhs-blue text-white text-xs font-semibold"><i class="fas fa-eye-slash"></i> Next: loss of vision</a>
+    </section>
+
+
+    <footer class="bg-slate-50 p-4 md:p-6 text-center border-t border-gray-200 text-xs text-gray-500 space-y-1">
+        <p><strong>Educational aid only.</strong> It does not replace local policies, clinical judgement, or senior and ophthalmology advice. Not for use as a clinical record.</p>
+        <p>Pictures are teaching illustrations drawn for this app, not clinical photographs. Check drug doses in the current BNF. See <a href="sources.html" class="underline">Sources</a> for what each section is based on. | EM Evidence</p>
+        <button onclick="window.print()" class="no-print mt-2 px-4 py-1.5 rounded-full bg-slate-800 text-white text-xs font-semibold"><i class="fas fa-print mr-1"></i>Print this page</button>
+    </footer>
+</div>
+<script src="art.js"></script>
+
+<script src="sw-register.js"></script>
+</body>
+</html>

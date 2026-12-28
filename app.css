@@ -1,0 +1,27 @@
+/* Eye Exam in the ED: small shared styles on top of the Tailwind bundle. */
+html { scroll-behavior: smooth; }
+section[id], [id].anchor { scroll-margin-top: 7rem; }
+.chip { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+details > summary { list-style: none; cursor: pointer; }
+details > summary::-webkit-details-marker { display: none; }
+details[open] .chev { transform: rotate(90deg); }
+.badge { display: inline-flex; align-items: center; gap: .25rem; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: .15rem .5rem; border-radius: 9999px; white-space: nowrap; }
+.badge-now { background: #b91c1c; color: #fff; }
+.badge-same { background: #ea580c; color: #fff; }
+.badge-urgent { background: #ca8a04; color: #fff; }
+.badge-routine { background: #15803d; color: #fff; }
+.badge-info { background: #e2e8f0; color: #1e293b; }
+.fig { background: #fff; border: 1px solid #e5e7eb; border-radius: .5rem; overflow: hidden; }
+.fig figcaption { font-size: 11px; color: #475569; padding: .4rem .6rem; border-top: 1px solid #f1f5f9; background: #f8fafc; }
+.illus-note { font-size: 10px; color: #64748b; font-style: italic; }
+.src { font-size: 11px; color: #64748b; }
+.src a { text-decoration: underline; }
+.prose-sm p + p { margin-top: .5rem; }
+.navpill[aria-current="page"] { background: #005EB8; color: #fff; }
+@media print {
+  nav, .no-print { display: none !important; }
+  body { background: #fff !important; padding: 0 !important; }
+  .shadow-2xl, .shadow-sm, .shadow-lg { box-shadow: none !important; }
+  details { display: block; }
+  details > *:not(summary) { display: block !important; }
+}

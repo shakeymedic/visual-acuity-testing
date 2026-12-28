@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sources – Eye Exam in the ED – EM Evidence</title>
+    <meta name="description" content="The guidance this eye examination app is based on, what has changed since Emergency Medicine Cases episode 9, and what is still to be checked.">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="tailwind.bundle.css">
+    <link rel="stylesheet" href="app.css">
+    <!-- Install as an app (PWA) -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#0891b2">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-title" content="Eye Exam">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+</head>
+<body class="bg-gray-100 min-h-screen p-2 md:p-8 flex justify-center items-start text-slate-800">
+
+<div class="max-w-6xl w-full bg-white shadow-2xl rounded-xl overflow-hidden border border-gray-200">
+
+    <header class="bg-slate-900 text-white p-4 flex items-center justify-between gap-3 border-b-4 border-nhs-blue">
+        <a href="index.html" class="flex items-center gap-3">
+            <img src="https://raw.githubusercontent.com/shakeymedic/wmem/main/emevidence_logo.png" alt="EM Evidence logo" class="h-12 w-auto">
+            <div>
+                <p class="text-[11px] uppercase tracking-wider text-blue-300 font-semibold">Eye Exam in the ED</p>
+                <h1 class="text-lg md:text-2xl font-extrabold tracking-tight leading-tight">Sources</h1>
+                <p class="text-blue-200 font-medium text-xs md:text-sm">What this app is based on</p>
+            </div>
+        </a>
+        <div class="hidden sm:block text-right">
+            <div class="inline-block bg-nhs-blue px-3 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider">Educational aid · UK practice</div>
+        </div>
+    </header>
+
+    <nav class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-gray-200" aria-label="Sections of the app">
+        <ul class="flex gap-1 overflow-x-auto px-2 py-2 text-xs font-semibold whitespace-nowrap"><li><a href="index.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-house mr-1 opacity-70"></i>Home</a></li><li><a href="exam.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-list-check mr-1 opacity-70"></i>Eye exam</a></li><li><a href="acuity.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-eye mr-1 opacity-70"></i>Visual acuity</a></li><li><a href="fundoscopy.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-circle-dot mr-1 opacity-70"></i>Fundoscopy &amp; drops</a></li><li><a href="red-eye.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-droplet mr-1 opacity-70"></i>Red eye</a></li><li><a href="vision-loss.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-eye-slash mr-1 opacity-70"></i>Vision loss</a></li><li><a href="cases.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-user-doctor mr-1 opacity-70"></i>Cases</a></li><li><a href="sources.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700" aria-current="page"><i class="fas fa-book mr-1 opacity-70"></i>Sources</a></li></ul>
+    </nav>
+
+    <section class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold mb-2"><i class="fas fa-book text-nhs-blue mr-1"></i>What this app is based on</h2>
+        <p class="text-xs md:text-sm text-gray-600 max-w-3xl">Checked on 28 December 2026. Where sources disagree, the app follows the most recent UK guidance and says so in the relevant section.</p>
+        <div class="overflow-x-auto mt-4">
+        <table class="w-full text-xs md:text-sm">
+            <thead class="bg-slate-100 text-left"><tr><th class="p-2">Source</th><th class="p-2">Date</th><th class="p-2">Used for</th></tr></thead>
+            <tbody class="divide-y divide-gray-100 align-top">
+                <tr><td class="p-2"><a class="underline" href="https://www.rcemlearning.co.uk/reference/atraumatic-red-eye/">RCEMLearning: Atraumatic Red Eye</a></td><td class="p-2">2023</td><td class="p-2">Red eye assessment, angle closure management, conjunctivitis antibiotic decisions, scleritis phenylephrine test, uveitis, subconjunctival haemorrhage</td></tr>
+                <tr><td class="p-2"><a class="underline" href="https://www.rcemlearning.co.uk/reference/sudden-visual-loss/">RCEMLearning: Sudden Visual Loss</a></td><td class="p-2">2024</td><td class="p-2">Approach to visual loss, CRAO evidence, optic neuritis steroids, dilating drop safety</td></tr>
+                <tr><td class="p-2"><a class="underline" href="https://www.rcemlearning.co.uk/reference/eye-infections/">RCEMLearning: Eye Infections</a></td><td class="p-2">2021, reviewed 2024</td><td class="p-2">Preseptal versus orbital cellulitis</td></tr>
+                <tr><td class="p-2">RCEMLearning blog: 24 Hour Ophthalmic Emergencies, <a class="underline" href="https://www.rcemlearning.co.uk/foamed/24-hour-ophthalmic-emergencies-part-1-acute-red-eye/">part 1</a>, <a class="underline" href="https://www.rcemlearning.co.uk/foamed/24-hour-ophthalmic-emergencies-part-3-sudden-vision-loss/">part 3</a>, <a class="underline" href="https://www.rcemlearning.co.uk/foamed/24-hour-ophthalmic-emergencies-part-4-flashes-floaters-and-double-vision/">part 4</a></td><td class="p-2">2025</td><td class="p-2">Endophthalmitis, keratitis, uveitis, vascular occlusions, optic neuritis, PVD and detachment, cranial nerve palsies</td></tr>
+                <tr><td class="p-2"><a class="underline" href="https://emergencymedicinecases.com/episode-9-nontraumatic-eye-emergencies/">Emergency Medicine Cases episode 9: Nontraumatic Eye Emergencies</a></td><td class="p-2">2010</td><td class="p-2">Six-part exam, pain patterns, angle closure features, PVD versus detachment, Terson syndrome (see the table below for what has changed)</td></tr>
+                <tr><td class="p-2"><a class="underline" href="https://academic.oup.com/rheumatology/article-pdf/59/3/e1/32529051/kez672.pdf">BSR guideline on giant cell arteritis</a> (Mackie et al, Rheumatology)</td><td class="p-2">2020</td><td class="p-2">GCA features, steroid doses, urgency, imaging timing, aspirin</td></tr>
+                <tr><td class="p-2"><a class="underline" href="https://www.nice.org.uk/guidance/ng128">NICE NG128: Stroke and TIA in over 16s</a></td><td class="p-2">2019</td><td class="p-2">Aspirin 300 mg and specialist review within 24 hours for TIA, including transient monocular loss; ROSIER</td></tr>
+                <tr><td class="p-2">National Clinical Guideline for Stroke for the UK and Ireland (via the <a class="underline" href="https://www.orthoptics.org.uk/wp-content/uploads/2024/09/BIOS-statement-on-Guidelines-for-Stroke.pdf">BIOS statement</a>)</td><td class="p-2">2023</td><td class="p-2">Joint ophthalmology and stroke management of retinal artery occlusion</td></tr>
+                <tr><td class="p-2"><a class="underline" href="https://www.nice.org.uk/guidance/ng82">NICE NG82: Age-related macular degeneration</a></td><td class="p-2">2018</td><td class="p-2">Fundus examination for visual change; wet AMD referral within 1 working day</td></tr>
+                <tr><td class="p-2"><a class="underline" href="https://www.nice.org.uk/guidance/ng143">NICE NG143: Fever in under 5s</a></td><td class="p-2">2019</td><td class="p-2">Kawasaki disease</td></tr>
+                <tr><td class="p-2">Summaries of product characteristics on <a class="underline" href="https://www.medicines.org.uk/emc">emc</a>: Minims Tropicamide 0.5% and 1%, Minims Phenylephrine 2.5%, Minims Pilocarpine 2%, acetazolamide injection, Timoptol, aciclovir eye ointment, Virgan</td><td class="p-2">Read 2026</td><td class="p-2">Drop doses, contraindications, duration of tropicamide, driving advice, acetazolamide contraindications</td></tr>
+                <tr><td class="p-2"><a class="underline" href="https://www.gov.uk/government/publications/nhs-diabetic-eye-screening-use-of-eye-drops/use-of-mydriatic-eye-drops-in-the-nhs-diabetic-eye-screening-programme">GOV.UK: mydriatic eye drops in NHS diabetic eye screening</a></td><td class="p-2">Updated May 2025</td><td class="p-2">Drops used in screening; not driving for at least 4 hours</td></tr>
+                <tr><td class="p-2"><a class="underline" href="https://pubmed.ncbi.nlm.nih.gov/11110501/">Pandit and Taylor, Diabetic Medicine</a>; <a class="underline" href="https://pubmed.ncbi.nlm.nih.gov/9375589/">Wolfs et al, Rotterdam Study</a></td><td class="p-2">2000; 1997</td><td class="p-2">Risk of angle closure after dilation</td></tr>
+                <tr><td class="p-2"><a class="underline" href="https://link.springer.com/10.1038/s41433-024-03029-w">Chen et al, "Central retinal artery occlusion: a stroke of the eye", Eye</a></td><td class="p-2">2024</td><td class="p-2">CRAO background and thrombolysis uncertainty</td></tr>
+            </tbody>
+        </table>
+        </div>
+    </section>
+
+    <section id="emcases" class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold mb-2">Emergency Medicine Cases episode 9 (2010): what still holds and what has changed</h2>
+        <p class="text-xs md:text-sm text-gray-600 mb-3 max-w-3xl">The episode is a good teaching framework, but it is North American and from 2010. Where current UK practice differs, the app follows the UK source.</p>
+        <div class="overflow-x-auto">
+        <table class="w-full text-xs md:text-sm">
+            <thead class="bg-slate-100 text-left"><tr><th class="p-2">Topic</th><th class="p-2">Episode 9 said</th><th class="p-2">UK practice used in this app</th></tr></thead>
+            <tbody class="divide-y divide-gray-100 align-top">
+                <tr><td class="p-2 font-semibold">Six-part eye exam</td><td class="p-2">Acuity, fields, pupils, movements, slit lamp, fundoscopy for every eye complaint</td><td class="p-2 text-green-800">Still holds; used as the backbone of the exam page.</td></tr>
+                <tr><td class="p-2 font-semibold">Pain patterns</td><td class="p-2">Scratchy = surface; deep ache = deeper; photophobia = uvea</td><td class="p-2 text-green-800">Still holds.</td></tr>
+                <tr><td class="p-2 font-semibold">CRAO treatment</td><td class="p-2">Ocular massage, aspirin, pressure lowering, paper-bag rebreathing, thrombolysis case by case</td><td class="p-2 text-amber-800">No good evidence for massage, rebreathing or pressure lowering (Cochrane; RCEMLearning 2024 and 2025). UK: joint ophthalmology and stroke management (stroke guideline 2023); thrombolysis only within local protocols or trials.</td></tr>
+                <tr><td class="p-2 font-semibold">Optic neuritis</td><td class="p-2">IV methylprednisolone then oral taper (ONTT)</td><td class="p-2 text-amber-800">Not routine in the ED; steroids speed recovery but do not change long-term vision. Specialist decision, lower threshold in atypical cases.</td></tr>
+                <tr><td class="p-2 font-semibold">GCA</td><td class="p-2">ACR criteria; oral steroids without eye symptoms, IV with</td><td class="p-2 text-amber-800">BSR 2020 doses and pathway: prednisolone 40 to 60 mg; IV methylprednisolone 500 mg to 1 g for visual loss; same-day ophthalmology; fast-track clinic.</td></tr>
+                <tr><td class="p-2 font-semibold">Kawasaki disease</td><td class="p-2">American Heart Association criteria</td><td class="p-2 text-amber-800">NICE NG143 wording used.</td></tr>
+                <tr><td class="p-2 font-semibold">Angle closure drugs</td><td class="p-2">Timolol, pilocarpine every 15 minutes, acetazolamide, mannitol</td><td class="p-2 text-amber-800">RCEMLearning: acetazolamide 500 mg IV, pilocarpine starting about an hour later; other drops on ophthalmology advice. Mannitol is a specialist decision.</td></tr>
+                <tr><td class="p-2 font-semibold">Contact lens keratitis</td><td class="p-2">Anti-pseudomonal drops</td><td class="p-2 text-amber-800">Same-day ophthalmology; scrape before intensive antibiotics where possible.</td></tr>
+            </tbody>
+        </table>
+        </div>
+    </section>
+
+    <section id="tocheck" class="p-4 md:p-8 border-b border-gray-200 bg-amber-50/60">
+        <h2 class="text-base md:text-lg font-bold mb-2 text-amber-900"><i class="fas fa-hourglass-half mr-1"></i>Not yet checked</h2>
+        <p class="text-xs md:text-sm text-amber-900 max-w-3xl">NICE Clinical Knowledge Summaries (CKS) and the BNF can only be opened from the UK and could not be read when this version was written. These items follow the sources named in each section and should be checked against them:</p>
+        <ul class="list-disc pl-5 mt-2 text-xs md:text-sm text-amber-900 space-y-1">
+            <li>NICE CKS Red eye, Conjunctivitis (infective), Shingles, Glaucoma (acute angle-closure), Uveitis, Scleritis and episcleritis, Retinal detachment, Giant cell arteritis.</li>
+            <li>BNF entries for tropicamide, phenylephrine eye drops, acetazolamide, pilocarpine, timolol eye drops, aciclovir and chloramphenicol eye drops.</li>
+            <li>The Royal College of Ophthalmologists' Emergency Eye Care Commissioning Guidance (first published July 2026), for referral timeframes.</li>
+        </ul>
+    </section>
+
+    <section class="p-4 md:p-8 text-xs md:text-sm text-gray-700">
+        <h2 class="text-base font-bold mb-2">About the pictures</h2>
+        <p>All illustrations were drawn for this app as vector graphics. They exaggerate the key features so they are easy to learn, and real eyes are subtler. No clinical photographs are used, so there are no patient images and no third-party copyright.</p>
+    </section>
+
+
+    <footer class="bg-slate-50 p-4 md:p-6 text-center border-t border-gray-200 text-xs text-gray-500 space-y-1">
+        <p><strong>Educational aid only.</strong> It does not replace local policies, clinical judgement, or senior and ophthalmology advice. Not for use as a clinical record.</p>
+        <p>Pictures are teaching illustrations drawn for this app, not clinical photographs. Check drug doses in the current BNF. See <a href="sources.html" class="underline">Sources</a> for what each section is based on. | EM Evidence</p>
+        <button onclick="window.print()" class="no-print mt-2 px-4 py-1.5 rounded-full bg-slate-800 text-white text-xs font-semibold"><i class="fas fa-print mr-1"></i>Print this page</button>
+    </footer>
+</div>
+<script src="art.js"></script>
+
+<script src="sw-register.js"></script>
+</body>
+</html>
