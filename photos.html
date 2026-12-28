@@ -90,7 +90,7 @@
             { f: 'fundus', img: 'proliferative-diabetic-retinopathy', title: 'Proliferative diabetic retinopathy', badge: 'urgent', what: 'Abnormal new vessels, which can bleed into the vitreous. New loss of vision from a vitreous haemorrhage needs same-day review.', link: 'vision-loss.html#vh', file: 'Fundus_Proliferative_retinopathy_EDA01.JPG', by: 'National Eye Institute, National Institutes of Health', lic: 'PD' },
             { f: 'fundus', img: 'retinal-detachment-ultrasound', title: 'Retinal detachment on ultrasound', badge: 'now', what: 'Ocular ultrasound showing a bright line of detached retina in the vitreous, attached at the back of the eye.', link: 'vision-loss.html#rd', file: 'Retinal_Detachment.jpg', by: 'CheckDO', lic: 'SA4' }
         ];
-        var BADGE = { now: ['badge-now', 'Immediate'], same: ['badge-same', 'Same day'], urgent: ['badge-urgent', 'Urgent'], routine: ['badge-routine', 'Routine'], orbit: ['badge-now', 'Immediate if orbital'], hzo: ['badge-same', 'Same day if the eye is involved'], uv: ['badge-same', 'Same or next day'], hyp: ['badge-same', 'Same day; immediate after eye surgery'] };
+        var BADGE = { now: ['badge-now', 'Immediate'], same: ['badge-same', 'Same day'], urgent: ['badge-urgent', 'Urgent'], routine: ['badge-routine', 'Routine'], orbit: ['badge-now', 'Immediate if orbital'], hzo: ['badge-now', 'Ophthalmology advice now'], uv: ['badge-same', 'Same day'], hyp: ['badge-same', 'Same day; immediate after eye surgery'] };
         function esc(s) { var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
         var list = document.getElementById('photoList');
         list.innerHTML = P.map(function (p) {
