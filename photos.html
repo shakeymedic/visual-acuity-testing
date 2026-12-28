@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real photos – Eye Exam in the ED – EM Evidence</title>
+    <meta name="description" content="Openly licensed clinical photographs of eye emergencies for Emergency Department teaching, each credited and linked to what to do.">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="tailwind.bundle.css">
+    <link rel="stylesheet" href="app.css">
+    <!-- Install as an app (PWA) -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#0891b2">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-title" content="Eye Exam">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+</head>
+<body class="bg-gray-100 min-h-screen p-2 md:p-8 flex justify-center items-start text-slate-800">
+
+<div class="max-w-6xl w-full bg-white shadow-2xl rounded-xl overflow-hidden border border-gray-200">
+
+    <header class="bg-slate-900 text-white p-4 flex items-center justify-between gap-3 border-b-4 border-nhs-blue">
+        <a href="index.html" class="flex items-center gap-3">
+            <img src="https://raw.githubusercontent.com/shakeymedic/wmem/main/emevidence_logo.png" alt="EM Evidence logo" class="h-12 w-auto">
+            <div>
+                <p class="text-[11px] uppercase tracking-wider text-blue-300 font-semibold">Eye Exam in the ED</p>
+                <h1 class="text-lg md:text-2xl font-extrabold tracking-tight leading-tight">Real photos</h1>
+                <p class="text-blue-200 font-medium text-xs md:text-sm">See the real thing</p>
+            </div>
+        </a>
+        <div class="hidden sm:block text-right">
+            <div class="inline-block bg-nhs-blue px-3 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider">Educational aid · UK practice</div>
+        </div>
+    </header>
+
+    <nav class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-gray-200" aria-label="Sections of the app">
+        <ul class="flex gap-1 overflow-x-auto px-2 py-2 text-xs font-semibold whitespace-nowrap"><li><a href="index.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-house mr-1 opacity-70"></i>Home</a></li><li><a href="exam.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-list-check mr-1 opacity-70"></i>Eye exam</a></li><li><a href="acuity.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-eye mr-1 opacity-70"></i>Visual acuity</a></li><li><a href="fundoscopy.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-circle-dot mr-1 opacity-70"></i>Fundoscopy &amp; drops</a></li><li><a href="red-eye.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-droplet mr-1 opacity-70"></i>Red eye</a></li><li><a href="vision-loss.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-eye-slash mr-1 opacity-70"></i>Vision loss</a></li><li><a href="cases.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-user-doctor mr-1 opacity-70"></i>Cases</a></li><li><a href="photos.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700" aria-current="page"><i class="fas fa-camera mr-1 opacity-70"></i>Photos</a></li><li><a href="sources.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-book mr-1 opacity-70"></i>Sources</a></li></ul>
+    </nav>
+
+    <section class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-2"><i class="fas fa-camera text-nhs-blue"></i> Real photos</h2>
+        <p class="text-xs md:text-sm text-gray-600 max-w-3xl">Sixteen clinical photographs to set beside the drawings in the rest of the app. Each one is openly licensed (public domain, CC BY or CC BY-SA) on Wikimedia Commons and is credited underneath. The photos have been resized, and one has been cropped. Each card links to the section that explains what to do.</p>
+        <div class="flex flex-wrap gap-2 mt-3 no-print text-xs" id="photoFilter">
+            <button type="button" data-f="all" class="px-3 py-1 rounded-full bg-nhs-blue text-white font-semibold">All</button>
+            <button type="button" data-f="front" class="px-3 py-1 rounded-full bg-gray-200 font-semibold">Front of the eye</button>
+            <button type="button" data-f="fundus" class="px-3 py-1 rounded-full bg-gray-200 font-semibold">Fundus and ultrasound</button>
+        </div>
+    </section>
+    <section class="p-4 md:p-8">
+        <div id="photoList" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></div>
+        <p class="src mt-6">Photographs: Wikimedia Commons. Credits and licences are under each photo. These are teaching examples, and a real patient may look quite different.</p>
+    </section>
+
+
+    <footer class="bg-slate-50 p-4 md:p-6 text-center border-t border-gray-200 text-xs text-gray-500 space-y-1">
+        <p><strong>Educational aid only.</strong> It does not replace local policies, clinical judgement, or senior and ophthalmology advice. Not for use as a clinical record.</p>
+        <p>Drawings are teaching illustrations made for this app; the photos on the Photos page are openly licensed and credited. Check drug doses in the current BNF. See <a href="sources.html" class="underline">Sources</a> for what each section is based on. | EM Evidence</p>
+        <button onclick="window.print()" class="no-print mt-2 px-4 py-1.5 rounded-full bg-slate-800 text-white text-xs font-semibold"><i class="fas fa-print mr-1"></i>Print this page</button>
+    </footer>
+</div>
+<script src="art.js"></script>
+    <script>
+    (function () {
+        var L = {
+            'PD': ['Public domain', 'https://creativecommons.org/publicdomain/mark/1.0/'],
+            'BY2': ['CC BY 2.0', 'https://creativecommons.org/licenses/by/2.0/'],
+            'BY3': ['CC BY 3.0', 'https://creativecommons.org/licenses/by/3.0/'],
+            'BY4': ['CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/'],
+            'SA25': ['CC BY-SA 2.5', 'https://creativecommons.org/licenses/by-sa/2.5/'],
+            'SA4': ['CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/']
+        };
+        var P = [
+            { f: 'front', img: 'adenoviral-conjunctivitis', title: 'Adenoviral conjunctivitis', badge: 'routine', what: 'Diffuse redness of the conjunctiva with watering. The cornea is clear.', link: 'red-eye.html#conjunctivitis', file: 'Adenoviral_conjunctivitis.png', by: 'Efros O, Zahavi A, Levine H, Hartal M', lic: 'BY4' },
+            { f: 'front', img: 'subconjunctival-haemorrhage', title: 'Subconjunctival haemorrhage', badge: 'routine', what: 'A flat patch of bright red blood under the conjunctiva, seen through a slit lamp. No pain and normal vision.', link: 'red-eye.html#subconj', file: 'Subconjunctival_hemorrhage.jpg', by: 'Imrankabirhossain', lic: 'SA4' },
+            { f: 'front', img: 'episcleritis', title: 'Episcleritis', badge: 'routine', what: 'A segment of redness on the white of the eye. It is usually mild discomfort rather than severe pain.', link: 'red-eye.html#scleritis', file: 'Episcleritis.jpg', by: 'Imrankabirhossain', lic: 'SA4' },
+            { f: 'front', img: 'scleritis-recurrent', title: 'Thinned sclera after recurrent scleritis', badge: 'same', what: 'The sclera has become see-through, so the dark tissue underneath shows bluish-grey. Active scleritis is very painful.', link: 'red-eye.html#scleritis', file: 'Recurrent_scleritis.jpg', by: 'Imrankabirhossain', lic: 'SA4' },
+            { f: 'front', img: 'anterior-uveitis', title: 'Anterior uveitis', badge: 'uv', what: 'Redness concentrated around the cornea (ciliary flush) and a small pupil.', link: 'red-eye.html#uveitis', file: 'Anterior-uveitis.jpg', by: 'Jonathan Trobe, MD, University of Michigan Kellogg Eye Center', lic: 'BY3' },
+            { f: 'front', img: 'keratic-precipitates', title: 'Keratic precipitates', badge: 'uv', what: 'Small white deposits of inflammatory cells on the back of the cornea (arrows), seen with a slit lamp in uveitis.', link: 'red-eye.html#uveitis', file: 'Keratic-precipitates.jpg', by: 'Jonathan Trobe, MD, University of Michigan Kellogg Eye Center', lic: 'BY3' },
+            { f: 'front', img: 'hypopyon', title: 'Hypopyon', badge: 'hyp', what: 'A level of white cells settled at the bottom of the anterior chamber. Think microbial keratitis, endophthalmitis or severe uveitis.', link: 'red-eye.html#endophthalmitis', file: 'Hypopyon_1.jpg', by: 'Imrankabirhossain', lic: 'SA4' },
+            { f: 'front', img: 'hyphaema', title: 'Hyphaema', badge: 'same', what: 'Blood in the anterior chamber, here filling about half of it. Usually after trauma; without trauma, think of a bleeding disorder or new vessels.', link: 'exam.html#inspection', file: 'Hyphema_-_occupying_half_of_anterior_chamber_of_eye.jpg', by: 'Rakesh Ahuja, MD', lic: 'SA25' },
+            { f: 'front', img: 'corneal-abrasion-fluorescein', title: 'Corneal abrasion with fluorescein', badge: 'routine', what: 'The area where the surface cells are missing takes up fluorescein and shows green.', link: 'exam.html#fluorescein', file: 'Corneal_Abrasion_with_Fluorescein_Staining.jpg', by: 'James Heilman, MD', lic: 'SA4' },
+            { f: 'front', img: 'hzo-fluorescein', title: 'Shingles affecting the eye, under blue light', badge: 'hzo', what: 'Fluorescein staining under cobalt blue light in herpes zoster ophthalmicus. Look for staining of the cornea, which means the eye itself is involved.', link: 'red-eye.html#hzo', file: 'HerpesZosterOpth.jpg', by: 'James Heilman, MD', lic: 'SA4' },
+            { f: 'front', img: 'periorbital-cellulitis', title: 'Periorbital (preseptal) cellulitis', badge: 'orbit', what: 'A red, swollen eyelid. Check for the orbital signs: proptosis, painful or restricted eye movements, double vision and reduced vision.', link: 'red-eye.html#orbital', file: 'Celulitis_Periorbitaria_(Preseptal).JPG', by: 'Afrodriguezg', lic: 'SA4' },
+            { f: 'fundus', img: 'papilloedema', title: 'Papilloedema', badge: 'now', what: 'Swollen optic disc with blurred margins and haemorrhages around it.', link: 'vision-loss.html#papilloedema', file: 'Papilledema.jpg', by: 'Jonathan Trobe, MD, University of Michigan Kellogg Eye Center', lic: 'BY3' },
+            { f: 'fundus', img: 'crao-cherry-red-spot', title: 'Central retinal artery occlusion', badge: 'now', what: 'Pale, swollen retina with a cherry-red spot at the centre of the macula.', link: 'vision-loss.html#crao', file: 'Cherry_red_spot_in_patient_with_central_retinal_artery_occlusion_(CRAO).jpg', by: 'Dr Gopal Bisht', lic: 'SA4' },
+            { f: 'fundus', img: 'crvo', title: 'Central retinal vein occlusion', badge: 'urgent', what: 'Haemorrhages scattered through all four quadrants of the retina. This photo is the colour panel of a two-panel figure.', link: 'vision-loss.html#rvo', file: 'Fondo_de_ojo_Ostrucci%C3%B3n_Vena_central.png', by: 'Werner JU, Böhm F, Lang GE, Dreyhaupt J, Lang GK, Enders C', lic: 'BY4', note: 'Cropped to the colour photograph.' },
+            { f: 'fundus', img: 'proliferative-diabetic-retinopathy', title: 'Proliferative diabetic retinopathy', badge: 'urgent', what: 'Abnormal new vessels, which can bleed into the vitreous. New loss of vision from a vitreous haemorrhage needs same-day review.', link: 'vision-loss.html#vh', file: 'Fundus_Proliferative_retinopathy_EDA01.JPG', by: 'National Eye Institute, National Institutes of Health', lic: 'PD' },
+            { f: 'fundus', img: 'retinal-detachment-ultrasound', title: 'Retinal detachment on ultrasound', badge: 'now', what: 'Ocular ultrasound showing a bright line of detached retina in the vitreous, attached at the back of the eye.', link: 'vision-loss.html#rd', file: 'Retinal_Detachment.jpg', by: 'CheckDO', lic: 'SA4' }
+        ];
+        var BADGE = { now: ['badge-now', 'Immediate'], same: ['badge-same', 'Same day'], urgent: ['badge-urgent', 'Urgent'], routine: ['badge-routine', 'Routine'], orbit: ['badge-now', 'Immediate if orbital'], hzo: ['badge-now', 'Ophthalmology advice now'], uv: ['badge-same', 'Same day'], hyp: ['badge-same', 'Same day; immediate after eye surgery'] };
+        function esc(s) { var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+        var list = document.getElementById('photoList');
+        list.innerHTML = P.map(function (p) {
+            var b = BADGE[p.badge], l = L[p.lic];
+            return '<figure class="fig photo-card" data-f="' + p.f + '">' +
+                '<img src="photos/' + p.img + '.jpg" alt="' + esc(p.title) + ': ' + esc(p.what) + '" loading="lazy" class="w-full h-56 object-cover bg-black">' +
+                '<figcaption><div class="flex items-start justify-between gap-2"><strong class="text-sm">' + esc(p.title) + '</strong><span class="' + b[0] + ' shrink-0">' + b[1] + '</span></div>' +
+                '<p class="mt-1">' + esc(p.what) + '</p>' +
+                '<p class="mt-1"><a class="text-nhs-blue font-semibold underline" href="' + p.link + '">What to do</a></p>' +
+                '<p class="src mt-2">Photo: ' + esc(p.by) + ', <a class="underline" href="https://commons.wikimedia.org/wiki/File:' + p.file + '" rel="noopener" target="_blank">Wikimedia Commons</a>, <a class="underline" href="' + l[1] + '" rel="noopener license" target="_blank">' + l[0] + '</a>. Resized.' + (p.note ? ' ' + p.note : '') + '</p>' +
+                '</figcaption></figure>';
+        }).join('');
+        var btns = document.querySelectorAll('#photoFilter button');
+        btns.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var f = btn.getAttribute('data-f');
+                btns.forEach(function (x) { x.className = 'px-3 py-1 rounded-full font-semibold ' + (x === btn ? 'bg-nhs-blue text-white' : 'bg-gray-200'); });
+                document.querySelectorAll('.photo-card').forEach(function (c) { c.style.display = (f === 'all' || c.getAttribute('data-f') === f) ? '' : 'none'; });
+            });
+        });
+    })();
+    </script>
+
+<script src="sw-register.js"></script>
+</body>
+</html>

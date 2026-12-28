@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The eye exam step by step – Eye Exam in the ED – EM Evidence</title>
+    <meta name="description" content="Step-by-step eye examination for the Emergency Department: history, acuity, pupils and RAPD, fields, movements, inspection, fluorescein, slit lamp, pressure and fundoscopy.">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="tailwind.bundle.css">
+    <link rel="stylesheet" href="app.css">
+    <!-- Install as an app (PWA) -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#0891b2">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-title" content="Eye Exam">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+</head>
+<body class="bg-gray-100 min-h-screen p-2 md:p-8 flex justify-center items-start text-slate-800">
+
+<div class="max-w-6xl w-full bg-white shadow-2xl rounded-xl overflow-hidden border border-gray-200">
+
+    <header class="bg-slate-900 text-white p-4 flex items-center justify-between gap-3 border-b-4 border-nhs-blue">
+        <a href="index.html" class="flex items-center gap-3">
+            <img src="https://raw.githubusercontent.com/shakeymedic/wmem/main/emevidence_logo.png" alt="EM Evidence logo" class="h-12 w-auto">
+            <div>
+                <p class="text-[11px] uppercase tracking-wider text-blue-300 font-semibold">Eye Exam in the ED</p>
+                <h1 class="text-lg md:text-2xl font-extrabold tracking-tight leading-tight">The eye exam, step by step</h1>
+                <p class="text-blue-200 font-medium text-xs md:text-sm">History · acuity · pupils · fields · movements · front of eye · fundus</p>
+            </div>
+        </a>
+        <div class="hidden sm:block text-right">
+            <div class="inline-block bg-nhs-blue px-3 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider">Educational aid · UK practice</div>
+        </div>
+    </header>
+
+    <nav class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-gray-200" aria-label="Sections of the app">
+        <ul class="flex gap-1 overflow-x-auto px-2 py-2 text-xs font-semibold whitespace-nowrap"><li><a href="index.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-house mr-1 opacity-70"></i>Home</a></li><li><a href="exam.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700" aria-current="page"><i class="fas fa-list-check mr-1 opacity-70"></i>Eye exam</a></li><li><a href="acuity.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-eye mr-1 opacity-70"></i>Visual acuity</a></li><li><a href="fundoscopy.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-circle-dot mr-1 opacity-70"></i>Fundoscopy &amp; drops</a></li><li><a href="red-eye.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-droplet mr-1 opacity-70"></i>Red eye</a></li><li><a href="vision-loss.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-eye-slash mr-1 opacity-70"></i>Vision loss</a></li><li><a href="cases.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-user-doctor mr-1 opacity-70"></i>Cases</a></li><li><a href="photos.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-camera mr-1 opacity-70"></i>Photos</a></li><li><a href="sources.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-book mr-1 opacity-70"></i>Sources</a></li></ul>
+    </nav>
+
+    <!-- INTRO -->
+    <section id="order" class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-2"><i class="fas fa-list-ol text-nhs-blue"></i> Do it in the same order every time</h2>
+        <p class="text-sm text-gray-700 mb-4 max-w-3xl">A fixed routine stops you missing things and stops one test spoiling the next (bright lights and drops change acuity and pupils). The order below follows the six-part eye examination taught by Emergency Medicine Cases (acuity, fields, pupils, movements, front of the eye, fundus), arranged so that nothing done early affects a later test.</p>
+        <ol class="grid grid-cols-2 md:grid-cols-5 gap-2 text-xs">
+            <li><a href="#history" class="block p-3 rounded-lg bg-slate-800 text-white h-full"><span class="font-bold text-yellow-300">0</span> History<br><span class="text-slate-300">pain, vision, risk</span></a></li>
+            <li><a href="acuity.html" class="block p-3 rounded-lg bg-nhs-blue text-white h-full"><span class="font-bold text-yellow-300">1</span> Visual acuity<br><span class="text-blue-100">each eye, pinhole</span></a></li>
+            <li><a href="#pupils" class="block p-3 rounded-lg bg-nhs-blue text-white h-full"><span class="font-bold text-yellow-300">2</span> Pupils<br><span class="text-blue-100">shape, size, RAPD</span></a></li>
+            <li><a href="#fields" class="block p-3 rounded-lg bg-nhs-blue text-white h-full"><span class="font-bold text-yellow-300">3</span> Visual fields<br><span class="text-blue-100">confrontation</span></a></li>
+            <li><a href="#movements" class="block p-3 rounded-lg bg-nhs-blue text-white h-full"><span class="font-bold text-yellow-300">4</span> Eye movements<br><span class="text-blue-100">diplopia, pain</span></a></li>
+            <li><a href="#inspection" class="block p-3 rounded-lg bg-cyan-700 text-white h-full"><span class="font-bold text-yellow-300">5</span> Look at the front<br><span class="text-cyan-100">lids, redness, chamber</span></a></li>
+            <li><a href="#fluorescein" class="block p-3 rounded-lg bg-cyan-700 text-white h-full"><span class="font-bold text-yellow-300">6</span> Fluorescein<br><span class="text-cyan-100">cornea</span></a></li>
+            <li><a href="#slitlamp" class="block p-3 rounded-lg bg-cyan-700 text-white h-full"><span class="font-bold text-yellow-300">7</span> Slit lamp<br><span class="text-cyan-100">if trained</span></a></li>
+            <li><a href="#iop" class="block p-3 rounded-lg bg-cyan-700 text-white h-full"><span class="font-bold text-yellow-300">8</span> Pressure (IOP)<br><span class="text-cyan-100">when relevant</span></a></li>
+            <li><a href="fundoscopy.html" class="block p-3 rounded-lg bg-emerald-700 text-white h-full"><span class="font-bold text-yellow-300">9</span> Fundoscopy<br><span class="text-emerald-100">dilate if needed</span></a></li>
+        </ol>
+        <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-3 text-xs md:text-sm">
+            <div class="flex gap-3 p-3 rounded border border-red-200 bg-red-50"><i class="fas fa-flask text-red-600 mt-0.5"></i><p class="text-red-900"><strong>Chemical injury is the exception:</strong> irrigate first, then examine. Do not delay irrigation for any of these steps.</p></div>
+            <div class="flex gap-3 p-3 rounded border border-amber-200 bg-amber-50"><i class="fas fa-triangle-exclamation text-amber-600 mt-0.5"></i><p class="text-amber-900"><strong>Possible penetrating injury or ruptured globe:</strong> do not press on the eye, do not evert the lid and do not measure the pressure. Shield the eye and refer.</p></div>
+        </div>
+        <figure class="fig mt-4 max-w-xl">
+            <div data-art="anatomy"></div>
+            <figcaption>The parts of the eye named in this app. Light passes through the cornea, anterior chamber, pupil, lens and vitreous before it reaches the retina. <span class="illus-note">Illustration.</span></figcaption>
+        </figure>
+    </section>
+
+    <!-- HISTORY -->
+    <section id="history" class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-3"><span class="bg-slate-800 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">0</span> History: the questions that change management</h2>
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs md:text-sm">
+            <div class="p-4 rounded-lg border border-gray-200">
+                <h3 class="font-bold mb-2">What sort of pain?</h3>
+                <ul class="space-y-2 text-gray-700">
+                    <li><strong>Gritty, scratchy, "something in my eye":</strong> usually the surface (lids, conjunctiva, cornea, foreign body).</li>
+                    <li><strong>Deep, boring ache:</strong> deeper structures, such as uveitis, scleritis or angle closure.</li>
+                    <li><strong>Photophobia:</strong> the cornea or the uveal tract (iris and ciliary body). Light in the <em>other</em> eye hurting the affected eye (consensual photophobia) points to uveitis.</li>
+                    <li><strong>Pain on eye movement:</strong> optic neuritis, scleritis or orbital cellulitis.</li>
+                    <li><strong>Pain at night, waking them:</strong> scleritis.</li>
+                </ul>
+                <p class="src mt-2">Pain patterns: Emergency Medicine Cases episode 9; RCEMLearning Atraumatic Red Eye.</p>
+            </div>
+            <div class="p-4 rounded-lg border border-gray-200">
+                <h3 class="font-bold mb-2">What has happened to the vision?</h3>
+                <ul class="space-y-2 text-gray-700">
+                    <li><strong>Speed:</strong> seconds to minutes suggests a blood vessel problem (artery occlusion, TIA) or retinal detachment. Hours to days suggests inflammation, such as optic neuritis.</li>
+                    <li><strong>One eye or both?</strong> Ask them to cover each eye in turn. Loss in both eyes, or in half the field of both eyes, points to the brain.</li>
+                    <li><strong>Pattern:</strong> blur, a "curtain" or shadow, flashes, new floaters, distortion of straight lines, haloes around lights.</li>
+                    <li><strong>Transient?</strong> Monocular loss that has fully recovered can be a TIA of the eye.</li>
+                    <li><strong>Double vision:</strong> does it go when either eye is covered? (see <a href="#movements" class="underline">eye movements</a>)</li>
+                </ul>
+                <p class="src mt-2">RCEMLearning Sudden Visual Loss (2024).</p>
+            </div>
+            <div class="p-4 rounded-lg border border-gray-200">
+                <h3 class="font-bold mb-2">Risk factors you must ask about</h3>
+                <ul class="space-y-2 text-gray-700">
+                    <li><strong>Contact lenses</strong> (keratitis, including Acanthamoeba).</li>
+                    <li><strong>Recent eye surgery or injections into the eye</strong> (endophthalmitis).</li>
+                    <li><strong>Trauma</strong>, especially hammering metal on metal (hidden intraocular foreign body).</li>
+                    <li><strong>Age over 50 with headache, jaw pain when chewing, scalp tenderness</strong> (giant cell arteritis).</li>
+                    <li><strong>Diabetes, hypertension, vascular disease, high myopia, previous retinal problems.</strong></li>
+                    <li><strong>Joint, back, bowel or skin disease</strong> (uveitis, scleritis).</li>
+                    <li><strong>Drugs</strong> that can trigger angle closure: anticholinergics (hyoscine, ipratropium), adrenergic drugs (salbutamol), SSRIs and some antihistamines. Also anticoagulants (bleeding).</li>
+                </ul>
+                <p class="src mt-2">Drug list: RCEMLearning Atraumatic Red Eye (2023).</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACUITY SUMMARY -->
+    <section id="acuity" class="p-4 md:p-8 border-b border-gray-200 bg-blue-50/40">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-2"><span class="bg-nhs-blue text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">1</span> Visual acuity: the vital sign of the eye</h2>
+        <p class="text-sm text-gray-700 max-w-3xl">Measure each eye separately, with distance glasses on, before any drops or bright lights. Pinhole any eye worse than 6/6. If they cannot read the top letter, work down the low-vision ladder (counting fingers, hand movements, perception of light) and record the distance.</p>
+        <a href="acuity.html" class="inline-flex items-center gap-2 mt-3 px-4 py-2 rounded-full bg-nhs-blue text-white text-xs font-semibold"><i class="fas fa-eye"></i> Full visual acuity guide, record builder and quiz</a>
+    </section>
+
+    <!-- PUPILS -->
+    <section id="pupils" class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-3"><span class="bg-nhs-blue text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">2</span> Pupils</h2>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div class="text-xs md:text-sm text-gray-700 space-y-3">
+                <ol class="space-y-2">
+                    <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>Look first.</strong> Size, shape and symmetry, in normal room light and then in dim light. An irregular pupil suggests uveitis (adhesions to the lens), previous surgery or trauma.</li>
+                    <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>Direct and consensual reflexes.</strong> Light in one eye should make both pupils constrict equally.</li>
+                    <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>Swinging light test for an RAPD.</strong> Patient looks into the distance. Shine a bright light in one eye for 2 to 3 seconds, then swing quickly to the other eye, and back. Repeat several times. Watch what the pupil does the moment the light arrives.</li>
+                    <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>Near response</strong> if the light reaction is poor (the pupils should constrict when looking at a near target).</li>
+                </ol>
+                <div class="p-3 rounded-lg border border-blue-100 bg-blue-50">
+                    <p class="font-bold text-nhs-darkblue mb-1">What an RAPD means</p>
+                    <p>A relative afferent pupillary defect shows that one optic nerve or retina is passing on less light signal than the other. It points to <strong>a large retinal problem</strong> (central retinal artery occlusion, large retinal detachment) or <strong>optic nerve disease</strong> (optic neuritis, ischaemic optic neuropathy, compression). Cataract and most corneal problems do not cause an RAPD, so a new RAPD with poor vision needs urgent explanation.</p>
+                </div>
+            </div>
+            <div>
+                <div class="rounded-lg border border-gray-200 p-3" data-art="rapd"></div>
+                <p class="illus-note mt-1">Interactive illustration of a left RAPD. Both pupils always stay the same size as each other; what changes is whether they constrict or dilate when the light arrives.</p>
+            </div>
+        </div>
+        <h3 class="font-bold text-sm mt-6 mb-2">Unequal pupils (anisocoria): which one is abnormal?</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs md:text-sm">
+            <div class="p-3 rounded-lg border border-gray-200">
+                <p class="font-bold mb-1">Difference bigger in bright light → the <u>large</u> pupil is abnormal (it fails to constrict)</p>
+                <ul class="list-disc pl-5 text-gray-700 space-y-1">
+                    <li><strong>Third nerve palsy</strong> (with ptosis and an eye that is "down and out"). A painful third nerve palsy with a dilated pupil may be a posterior communicating artery aneurysm: emergency imaging with angiography.</li>
+                    <li>Acute angle closure (mid-dilated, fixed, with a red painful eye).</li>
+                    <li>Drops (dilating drops, or contact with hyoscine patches or ipratropium nebulisers).</li>
+                    <li>Iris damage after trauma, or a tonic (Adie) pupil.</li>
+                </ul>
+            </div>
+            <div class="p-3 rounded-lg border border-gray-200">
+                <p class="font-bold mb-1">Difference bigger in dim light → the <u>small</u> pupil is abnormal (it fails to dilate)</p>
+                <ul class="list-disc pl-5 text-gray-700 space-y-1">
+                    <li><strong>Horner syndrome:</strong> small pupil with mild ptosis. A new painful Horner syndrome with neck or face pain needs urgent imaging for carotid artery dissection.</li>
+                    <li>Anterior uveitis (small, sometimes irregular, with a red photophobic eye).</li>
+                    <li>Miotic drops (pilocarpine) or opioids (both pupils).</li>
+                </ul>
+                <p class="text-gray-500 mt-2">A difference of 1 mm or less with normal reactions is common and usually harmless (physiological anisocoria).</p>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">
+            <figure class="fig"><div data-art="palsy" data-opts='{"type":"third"}'></div><figcaption>Right third nerve palsy: ptosis, dilated pupil, eye down and out. <span class="illus-note">Illustration.</span></figcaption></figure>
+            <figure class="fig"><div data-art="palsy" data-opts='{"type":"horner"}'></div><figcaption>Right Horner syndrome: mild ptosis and a small pupil, more obvious in dim light. <span class="illus-note">Illustration.</span></figcaption></figure>
+        </div>
+        <p class="src mt-2">Third nerve palsy imaging: RCEMLearning, 24 Hour Ophthalmic Emergencies part 4 (2025).</p>
+    </section>
+
+    <!-- FIELDS -->
+    <section id="fields" class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-3"><span class="bg-nhs-blue text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">3</span> Visual fields by confrontation</h2>
+        <div class="grid grid-cols-1 lg:grid-cols-5 gap-6">
+            <ol class="lg:col-span-2 space-y-2 text-xs md:text-sm text-gray-700">
+                <li class="p-2.5 bg-gray-50 rounded border border-gray-100">Sit about 1 metre away, with your eyes level with the patient's.</li>
+                <li class="p-2.5 bg-gray-50 rounded border border-gray-100">To test their right eye, the patient covers their left eye and looks at your left eye. You close your right eye, so your field is a rough comparison.</li>
+                <li class="p-2.5 bg-gray-50 rounded border border-gray-100">Bring a moving finger (or a white or red pin) in from the edge, halfway between you, in each of the four quadrants. Ask them to say "now" when they see it. Alternatively, hold up 1 or 2 fingers in each quadrant and ask how many they see.</li>
+                <li class="p-2.5 bg-gray-50 rounded border border-gray-100">Check the centre: is your face complete? Is a red object equally red in each eye? Washed-out red in one eye (red desaturation) suggests optic nerve disease.</li>
+                <li class="p-2.5 bg-gray-50 rounded border border-gray-100">Repeat for the other eye. Draw what you find, as the patient sees it.</li>
+            </ol>
+            <div class="lg:col-span-3 grid grid-cols-2 gap-3">
+                <figure class="fig"><div data-art="fields" data-opts='{"type":"curtain-right"}'></div><figcaption><strong>Shadow from the edge, one eye:</strong> retinal detachment (the shadow is opposite the detached retina).</figcaption></figure>
+                <figure class="fig"><div data-art="fields" data-opts='{"type":"inferior-altitudinal-right"}'></div><figcaption><strong>Upper or lower half, one eye:</strong> branch retinal artery occlusion or ischaemic optic neuropathy.</figcaption></figure>
+                <figure class="fig"><div data-art="fields" data-opts='{"type":"central-right"}'></div><figcaption><strong>Central blur, one eye:</strong> optic neuritis or macular disease.</figcaption></figure>
+                <figure class="fig"><div data-art="fields" data-opts='{"type":"bitemporal"}'></div><figcaption><strong>Both outer halves:</strong> chiasm, such as a pituitary tumour or apoplexy.</figcaption></figure>
+                <figure class="fig"><div data-art="fields" data-opts='{"type":"homonymous-right"}'></div><figcaption><strong>Same half in both eyes:</strong> behind the chiasm, such as an occipital or posterior circulation stroke. Use the stroke pathway.</figcaption></figure>
+                <figure class="fig"><div data-art="fields" data-opts='{"type":"quadrant-right-superior"}'></div><figcaption><strong>Same quarter in both eyes:</strong> a lesion in the optic radiation (temporal or parietal lobe).</figcaption></figure>
+            </div>
+        </div>
+        <p class="illus-note mt-2">Field diagrams are drawn as the patient sees them: dark areas are missing. Confrontation only picks up large defects, so a normal result does not rule out a smaller one.</p>
+    </section>
+
+    <!-- MOVEMENTS -->
+    <section id="movements" class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-3"><span class="bg-nhs-blue text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">4</span> Eye movements and double vision</h2>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 text-xs md:text-sm text-gray-700">
+            <div class="space-y-3">
+                <p>Hold a target about 50 cm away and ask the patient to follow it in an <strong>"H" pattern</strong> without moving their head. Ask about double vision and pain at each position, and watch for nystagmus.</p>
+                <div class="p-3 rounded-lg border border-blue-100 bg-blue-50">
+                    <p class="font-bold text-nhs-darkblue mb-1">First question in double vision: one eye or two?</p>
+                    <p><strong>Monocular diplopia</strong> persists when the <em>other</em> eye is covered. It comes from the eye itself (cataract, refractive error, corneal problems) and is rarely an emergency.</p>
+                    <p class="mt-1"><strong>Binocular diplopia</strong> disappears when <em>either</em> eye is covered. The eyes are misaligned: think cranial nerve palsy, myasthenia, thyroid eye disease, orbital disease or giant cell arteritis.</p>
+                </div>
+                <ul class="space-y-2">
+                    <li><span class="badge badge-now">Immediate</span> <strong>Third nerve palsy</strong>, especially with a dilated pupil or pain: urgent CT or MR angiography for aneurysm. RCEMLearning advises urgent imaging with angiography for every third nerve palsy, partial or complete.</li>
+                    <li><span class="badge badge-urgent">Urgent</span> <strong>Sixth nerve palsy</strong> (cannot look out): often microvascular in older people with vascular risk factors. <strong>Both sixth nerves</strong>, or swollen discs, suggest raised intracranial pressure and need immediate assessment and imaging.</li>
+                    <li><span class="badge badge-urgent">Urgent</span> <strong>Fourth nerve palsy</strong> (vertical double vision, worse looking down, head tilt): often old or traumatic. An old photo showing a head tilt suggests a long-standing cause.</li>
+                    <li><span class="badge badge-now">Immediate</span> <strong>Painful, restricted movements with a swollen eyelid and fever</strong>: orbital cellulitis.</li>
+                    <li><span class="badge badge-now">Immediate</span> <strong>Double vision over age 50 with headache or jaw pain</strong>: giant cell arteritis.</li>
+                </ul>
+                <p class="src">RCEMLearning, 24 Hour Ophthalmic Emergencies part 4 (2025). Urgency labels are a guide; follow your local pathway.</p>
+            </div>
+            <div class="space-y-3">
+                <figure class="fig"><div data-art="palsy" data-opts='{"type":"third"}'></div><figcaption>Third nerve: ptosis, dilated pupil, eye rests down and out and cannot turn in. <span class="illus-note">Illustration.</span></figcaption></figure>
+                <figure class="fig"><div data-art="palsy" data-opts='{"type":"sixth"}'></div><figcaption>Sixth nerve: the eye cannot turn outwards; double vision is horizontal and worse at distance. <span class="illus-note">Illustration.</span></figcaption></figure>
+                <figure class="fig"><div data-art="palsy" data-opts='{"type":"fourth"}'></div><figcaption>Fourth nerve: one eye sits higher; vertical double vision worse looking down (stairs, reading). <span class="illus-note">Illustration.</span></figcaption></figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- INSPECTION -->
+    <section id="inspection" class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-3"><span class="bg-cyan-700 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">5</span> Look at the front of the eye</h2>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 text-xs md:text-sm text-gray-700">
+            <div>
+                <p class="mb-2">Use a bright pen torch and, if you have one, a magnifier or slit lamp. Work from the outside in:</p>
+                <ul class="space-y-2">
+                    <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>Face and lids:</strong> rash in the forehead and nose (shingles), swelling, redness, ptosis, lumps, lashes turning in.</li>
+                    <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>Orbit:</strong> is one eye pushed forward (proptosis)? Is the conjunctiva swollen (chemosis)?</li>
+                    <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>Pattern of redness:</strong> all over and worst towards the edges (conjunctivitis), a ring around the cornea (ciliary flush: keratitis, uveitis, angle closure), one segment (episcleritis), deep purple (scleritis), or a flat sheet of blood (subconjunctival haemorrhage). See the <a href="red-eye.html#patterns" class="underline">red eye patterns</a>.</li>
+                    <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>Cornea:</strong> clear or hazy? Any white spot (infiltrate)? A white spot in a contact lens wearer is microbial keratitis until proved otherwise.</li>
+                    <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>Anterior chamber:</strong> pus forming a level (hypopyon) or blood (hyphaema). Estimate depth with the oblique torch test (below).</li>
+                    <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>Evert the upper lid</strong> if anything suggests a foreign body, unless a penetrating injury is possible.</li>
+                </ul>
+            </div>
+            <div class="space-y-3">
+                <figure class="fig"><div data-art="torch"></div><figcaption><strong>Oblique torch test:</strong> shine the torch from the temporal side, level with the iris. If the iris is bowed forward (shallow chamber), the nasal half falls into shadow. It is a rough screen only, but a shallow chamber is a reason to think twice before dilating. <span class="illus-note">Illustration.</span></figcaption></figure>
+                <figure class="fig"><div data-art="eversion"></div>
+                    <figcaption><strong>Everting the upper lid:</strong> (1) ask the patient to keep looking down; (2) place a cotton bud along the upper lid crease; (3) hold the lashes and pull the lid out and up; (4) fold it over the bud and look for a foreign body under the lid. To return it, ask the patient to look up. <span class="illus-note">Illustration.</span></figcaption></figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- FLUORESCEIN -->
+    <section id="fluorescein" class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-3"><span class="bg-cyan-700 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">6</span> Fluorescein staining</h2>
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 text-xs md:text-sm text-gray-700">
+            <ol class="space-y-2">
+                <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>After acuity and pupils.</strong> Ask contact lens wearers to remove their lenses first, because fluorescein stains soft lenses.</li>
+                <li class="p-2.5 bg-gray-50 rounded border border-gray-100">If the eye is too painful to open, a drop of topical anaesthetic helps examination. It also helps diagnosis: pain from a surface problem eases, pain from uveitis or angle closure does not.</li>
+                <li class="p-2.5 bg-gray-50 rounded border border-gray-100">Use a fluorescein drop, or touch a strip moistened with saline to the inside of the lower lid. Ask them to blink.</li>
+                <li class="p-2.5 bg-gray-50 rounded border border-gray-100">Look with <strong>cobalt blue light</strong> (slit lamp or the blue filter on an ophthalmoscope or pen torch). Damaged epithelium glows green.</li>
+                <li class="p-2.5 bg-gray-50 rounded border border-gray-100">Do not send patients home with topical anaesthetic drops unless your local policy allows it.</li>
+            </ol>
+            <div class="lg:col-span-2 grid grid-cols-2 gap-3">
+                <figure class="fig"><div data-art="eye" data-opts='{"blue":true,"stain":"abrasion"}'></div><figcaption><strong>Abrasion:</strong> a sharp-edged patch. Ask about trauma; check under the upper lid if there are vertical scratches.</figcaption></figure>
+                <figure class="fig"><div data-art="eye" data-opts='{"blue":true,"stain":"dendrite"}'></div><figcaption><strong>Dendritic ulcer:</strong> a branching line with bulbs at the ends: herpes simplex keratitis. <strong>No steroid drops.</strong></figcaption></figure>
+                <figure class="fig"><div data-art="eye" data-opts='{"blue":true,"stain":"punctate"}'></div><figcaption><strong>Fine dots (punctate staining):</strong> dry eye, UV injury ("arc eye", hours after welding or sun lamps), contact lens overwear or viral conjunctivitis.</figcaption></figure>
+                <figure class="fig"><div data-art="eye" data-opts='{"blue":true,"stain":"ulcer"}'></div><figcaption><strong>Round staining area over a white spot:</strong> corneal ulcer, possibly microbial keratitis. Same-day ophthalmology.</figcaption></figure>
+                <figure class="fig col-span-2 md:col-span-1"><div data-art="eye" data-opts='{"blue":true,"stain":"seidel"}'></div><figcaption><strong>Seidel test:</strong> concentrated fluorescein over a suspected wound; aqueous leaking out shows as a dark stream in the green. A positive test means a full-thickness injury: shield and refer immediately.</figcaption></figure>
+            </div>
+        </div>
+        <p class="illus-note mt-2">Illustrations of what you see in cobalt blue light.</p>
+    </section>
+
+    <!-- SLIT LAMP -->
+    <section id="slitlamp" class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-3"><span class="bg-cyan-700 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">7</span> Slit lamp: the basics</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs md:text-sm text-gray-700">
+            <ul class="space-y-2">
+                <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>Set-up:</strong> patient's chin on the rest and forehead against the band; adjust the table so they are comfortable. Set the eyepieces to your eyes. Start at low magnification with a broad beam.</li>
+                <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>Systematic sweep:</strong> lids and lashes → conjunctiva → cornea → anterior chamber → iris → lens.</li>
+                <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>Anterior chamber cells:</strong> turn the room lights off, use a short, narrow, bright beam at an angle, and focus in the dark space between cornea and lens. Floating white cells (like dust in a projector beam) and a hazy beam (flare) mean anterior uveitis.</li>
+            </ul>
+            <ul class="space-y-2">
+                <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>What to look for:</strong> foreign bodies and rust rings, corneal infiltrates, dendrites, keratic precipitates (white dots on the back of the cornea in uveitis), hypopyon, hyphaema, iris shape.</li>
+                <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>If you are not trained:</strong> a pen torch, a magnifier and the blue light on an ophthalmoscope still find most important problems. Describe what you saw and did not see when you refer.</li>
+            </ul>
+        </div>
+        <p class="src mt-2">RCEMLearning Atraumatic Red Eye (2023); RCEMLearning, 24 Hour Ophthalmic Emergencies part 1 (2025).</p>
+    </section>
+
+    <!-- IOP -->
+    <section id="iop" class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-3"><span class="bg-cyan-700 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">8</span> Intraocular pressure</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs md:text-sm text-gray-700">
+            <div class="p-3 rounded-lg border border-gray-200"><p class="font-bold mb-1">When</p><p>Suspected acute angle closure, a painful red eye with a hazy cornea, or when ophthalmology asks for it.</p></div>
+            <div class="p-3 rounded-lg border border-gray-200"><p class="font-bold mb-1">How</p><p>A handheld tonometer (rebound or applanation type) after topical anaesthetic if the device needs it. Follow the device instructions. Feeling the globe through the lids only shows a very hard eye and is unreliable.</p></div>
+            <div class="p-3 rounded-lg border border-gray-200"><p class="font-bold mb-1">Interpret</p><p>Normal pressure is up to about 21 mmHg. In acute angle closure it is often 40 to 80 mmHg. <strong>Never</strong> measure pressure if a ruptured globe or penetrating injury is possible.</p></div>
+        </div>
+        <p class="src mt-2">RCEMLearning Atraumatic Red Eye (normal up to 21 mmHg); Emergency Medicine Cases episode 9 (often 40 to 80 mmHg in angle closure).</p>
+    </section>
+
+    <!-- FUNDOSCOPY LINK -->
+    <section class="p-4 md:p-8 border-b border-gray-200 bg-emerald-50/50">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-2"><span class="bg-emerald-700 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">9</span> Fundoscopy</h2>
+        <p class="text-sm text-gray-700 max-w-3xl">Check the red reflex, then the disc, vessels, retina and macula. Record acuity and pupils <strong>before</strong> you use dilating drops, and do not dilate a patient who needs their pupils watched.</p>
+        <a href="fundoscopy.html" class="inline-flex items-center gap-2 mt-3 px-4 py-2 rounded-full bg-emerald-700 text-white text-xs font-semibold"><i class="fas fa-circle-dot"></i> Fundoscopy guide, dilating drops and fundus pictures</a>
+    </section>
+
+    <!-- DOCUMENT -->
+    <section id="record" class="p-4 md:p-8">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-3"><i class="fas fa-file-medical text-nhs-blue"></i> Example: a complete eye examination entry</h2>
+        <p class="text-xs md:text-sm text-gray-600 mb-3">An invented example of a red eye in a contact lens wearer. Write findings for each eye, including the normal ones, so the next clinician can compare.</p>
+        <pre id="recordExample" class="chip text-xs md:text-sm bg-slate-900 text-green-200 p-4 rounded-lg overflow-x-auto whitespace-pre-wrap">Hx: 3/7 painful red L eye, photophobia, watering. Wears monthly soft CLs, slept in them twice this week. No trauma. No eye surgery.
+VA (own glasses, CLs removed): R 6/6, L 6/18 PH 6/12
+Pupils: R round, reactive. L round, slightly sluggish, no RAPD.
+Fields to confrontation: full both eyes.
+Eye movements: full, no diplopia, no pain.
+R eye: white, cornea clear.
+L eye: ciliary injection. 2 mm white infiltrate inferior to centre of cornea, staining with fluorescein. No hypopyon.
+IOP: not measured (not indicated).
+Fundi: red reflex present both eyes; not dilated.
+Impression: L microbial keratitis (contact lens related) until proven otherwise.
+Plan: no CLs; lenses and case kept for culture. Discussed with on-call ophthalmology 14:10, seen today in eye casualty.</pre>
+        <button id="copyRecord" type="button" class="no-print mt-2 px-4 py-1.5 rounded-full bg-nhs-blue text-white text-xs font-semibold"><i class="fas fa-copy mr-1"></i>Copy as a template</button>
+    </section>
+
+
+    <footer class="bg-slate-50 p-4 md:p-6 text-center border-t border-gray-200 text-xs text-gray-500 space-y-1">
+        <p><strong>Educational aid only.</strong> It does not replace local policies, clinical judgement, or senior and ophthalmology advice. Not for use as a clinical record.</p>
+        <p>Drawings are teaching illustrations made for this app; the photos on the Photos page are openly licensed and credited. Check drug doses in the current BNF. See <a href="sources.html" class="underline">Sources</a> for what each section is based on. | EM Evidence</p>
+        <button onclick="window.print()" class="no-print mt-2 px-4 py-1.5 rounded-full bg-slate-800 text-white text-xs font-semibold"><i class="fas fa-print mr-1"></i>Print this page</button>
+    </footer>
+</div>
+<script src="art.js"></script>
+<script>
+document.getElementById('copyRecord').addEventListener('click', function () {
+    var btn = this, txt = document.getElementById('recordExample').textContent;
+    if (!navigator.clipboard) return;
+    navigator.clipboard.writeText(txt).then(function () {
+        btn.innerHTML = '<i class="fas fa-check mr-1"></i>Copied';
+        setTimeout(function () { btn.innerHTML = '<i class="fas fa-copy mr-1"></i>Copy as a template'; }, 1500);
+    }).catch(function () {});
+});
+</script>
+
+<script src="sw-register.js"></script>
+</body>
+</html>

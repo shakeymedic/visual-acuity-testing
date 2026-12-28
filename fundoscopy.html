@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundoscopy and dilating drops – Eye Exam in the ED – EM Evidence</title>
+    <meta name="description" content="How to use dilating drops safely in the ED, direct ophthalmoscopy technique, and illustrated abnormal fundi with what to do.">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="tailwind.bundle.css">
+    <link rel="stylesheet" href="app.css">
+    <!-- Install as an app (PWA) -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#0891b2">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-title" content="Eye Exam">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+</head>
+<body class="bg-gray-100 min-h-screen p-2 md:p-8 flex justify-center items-start text-slate-800">
+
+<div class="max-w-6xl w-full bg-white shadow-2xl rounded-xl overflow-hidden border border-gray-200">
+
+    <header class="bg-slate-900 text-white p-4 flex items-center justify-between gap-3 border-b-4 border-nhs-blue">
+        <a href="index.html" class="flex items-center gap-3">
+            <img src="https://raw.githubusercontent.com/shakeymedic/wmem/main/emevidence_logo.png" alt="EM Evidence logo" class="h-12 w-auto">
+            <div>
+                <p class="text-[11px] uppercase tracking-wider text-blue-300 font-semibold">Eye Exam in the ED</p>
+                <h1 class="text-lg md:text-2xl font-extrabold tracking-tight leading-tight">Fundoscopy and dilating drops</h1>
+                <p class="text-blue-200 font-medium text-xs md:text-sm">Dilate safely · Look systematically · Act on what you see</p>
+            </div>
+        </a>
+        <div class="hidden sm:block text-right">
+            <div class="inline-block bg-nhs-blue px-3 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider">Educational aid · UK practice</div>
+        </div>
+    </header>
+
+    <nav class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-gray-200" aria-label="Sections of the app">
+        <ul class="flex gap-1 overflow-x-auto px-2 py-2 text-xs font-semibold whitespace-nowrap"><li><a href="index.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-house mr-1 opacity-70"></i>Home</a></li><li><a href="exam.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-list-check mr-1 opacity-70"></i>Eye exam</a></li><li><a href="acuity.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-eye mr-1 opacity-70"></i>Visual acuity</a></li><li><a href="fundoscopy.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700" aria-current="page"><i class="fas fa-circle-dot mr-1 opacity-70"></i>Fundoscopy &amp; drops</a></li><li><a href="red-eye.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-droplet mr-1 opacity-70"></i>Red eye</a></li><li><a href="vision-loss.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-eye-slash mr-1 opacity-70"></i>Vision loss</a></li><li><a href="cases.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-user-doctor mr-1 opacity-70"></i>Cases</a></li><li><a href="photos.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-camera mr-1 opacity-70"></i>Photos</a></li><li><a href="sources.html" class="navpill block px-3 py-1.5 rounded-full hover:bg-blue-50 text-slate-700"><i class="fas fa-book mr-1 opacity-70"></i>Sources</a></li></ul>
+    </nav>
+
+    <section id="why" class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-3"><i class="fas fa-circle-question text-nhs-blue"></i> When fundoscopy matters in the ED</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs md:text-sm">
+            <div class="p-3 rounded-lg bg-blue-50/60 border border-blue-100"><p class="font-bold text-nhs-darkblue">Sudden loss of vision</p><p class="text-gray-700">Artery or vein occlusion, detachment, vitreous haemorrhage. NICE NG82 advises fundus examination for people presenting with a change in vision.</p></div>
+            <div class="p-3 rounded-lg bg-blue-50/60 border border-blue-100"><p class="font-bold text-nhs-darkblue">Headache</p><p class="text-gray-700">Swollen discs (papilloedema) mean raised intracranial pressure until proved otherwise.</p></div>
+            <div class="p-3 rounded-lg bg-blue-50/60 border border-blue-100"><p class="font-bold text-nhs-darkblue">Very high blood pressure</p><p class="text-gray-700">Haemorrhages, cotton wool spots and swollen discs suggest a hypertensive emergency.</p></div>
+            <div class="p-3 rounded-lg bg-blue-50/60 border border-blue-100"><p class="font-bold text-nhs-darkblue">Flashes and floaters</p><p class="text-gray-700">You will rarely see a peripheral tear with a direct ophthalmoscope, so these patients still need a dilated specialist examination.</p></div>
+        </div>
+        <div class="mt-4 flex gap-3 p-3 rounded border border-amber-200 bg-amber-50 text-xs md:text-sm text-amber-900"><i class="fas fa-clock text-amber-600 mt-0.5"></i><p><strong>Before any drops:</strong> record visual acuity, pupil size and reactions (including RAPD), and fields. Once the pupils are dilated you cannot check them again for several hours.</p></div>
+    </section>
+
+    <!-- DROPS -->
+    <section id="drops" class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-1"><i class="fas fa-eye-dropper text-nhs-blue"></i> Dilating drops: a practical guide</h2>
+        <p class="text-xs md:text-sm text-gray-600 mb-4 max-w-3xl">A dilated pupil shows you far more than the disc. In most adults one short-acting drop is enough. Follow your department's policy and patient group directions.</p>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div class="rounded-lg border-2 border-red-200 p-4">
+                <h3 class="font-bold text-red-800 text-sm mb-2"><i class="fas fa-ban mr-1"></i>Do not dilate (or discuss first) if</h3>
+                <ul class="space-y-2 text-xs md:text-sm text-gray-700">
+                    <li><strong>The patient needs their pupils watched:</strong> head injury, reduced consciousness, after neurosurgery, a possible evolving third nerve palsy, or anyone on neurological observations. Ask the senior doctor first.</li>
+                    <li><strong>Known narrow angles or a previous angle-closure attack</strong>, unless they have had laser treatment (iridotomy). Tropicamide's licence lists narrow angles as a contraindication.</li>
+                    <li><strong>A shallow anterior chamber</strong> on the oblique torch test: discuss with ophthalmology.</li>
+                    <li><strong>Acuity, pupils and fields have not yet been recorded.</strong></li>
+                    <li><strong>Allergy</strong> to the drop.</li>
+                </ul>
+                <p class="src mt-2">Contraindications: Minims Tropicamide and Minims Phenylephrine 2.5% summaries of product characteristics (emc).</p>
+            </div>
+            <div class="rounded-lg border border-gray-200 p-4">
+                <h3 class="font-bold text-sm mb-2"><i class="fas fa-flask mr-1 text-nhs-blue"></i>Which drop?</h3>
+                <div class="overflow-x-auto">
+                <table class="w-full text-xs md:text-sm">
+                    <thead class="bg-slate-100 text-left"><tr><th class="p-2">Drop</th><th class="p-2">Use</th><th class="p-2">Cautions</th></tr></thead>
+                    <tbody class="divide-y divide-gray-100 align-top">
+                        <tr><td class="p-2 font-bold">Tropicamide 1% or 0.5%</td><td class="p-2">First choice. Adults: 1 drop, a second drop after 5 minutes; a further drop after 30 minutes if needed. Effects can last <strong>up to 6 hours</strong>.</td><td class="p-2">Narrow angles. Inflamed eyes absorb more. Children: no stronger than 0.5% in small infants; systemic side effects can occur.</td></tr>
+                        <tr><td class="p-2 font-bold">Phenylephrine 2.5%</td><td class="p-2">Added when tropicamide alone does not dilate enough (often in dark irides). 1 drop; may be repeated once after at least an hour.</td><td class="p-2">Contraindicated in cardiac disease, hypertension, aneurysm, thyrotoxicosis, tachycardia, and with MAOIs, tricyclics or antihypertensives (including beta-blockers). Stings: a drop of topical anaesthetic first helps.</td></tr>
+                        <tr><td class="p-2 font-bold">Cyclopentolate, atropine</td><td class="p-2">Longer acting. Used by ophthalmology for pain relief in uveitis or for cycloplegia, not for routine ED fundoscopy.</td><td class="p-2">Effects last much longer than tropicamide.</td></tr>
+                    </tbody>
+                </table>
+                </div>
+                <p class="src mt-2">Doses and cautions: Minims Tropicamide 0.5% and 1%, Minims Phenylephrine 2.5% SmPCs (emc). The NHS diabetic eye screening programme uses tropicamide 0.5% or 1%, with phenylephrine 2.5% in some cases (GOV.UK, 2025). Check the BNF and your local formulary.</p>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 mt-4 text-xs md:text-sm">
+            <div class="rounded-lg border border-gray-200 p-4">
+                <h3 class="font-bold mb-2">Giving the drops</h3>
+                <ol class="list-decimal pl-5 space-y-1 text-gray-700">
+                    <li>Check the drug, strength, expiry and which eye(s).</li>
+                    <li>Patient tilts head back and looks up; gently pull down the lower lid and place one drop in the pocket. Do not touch the eye with the dropper.</li>
+                    <li>Ask them to close the eye and press gently on the inner corner for about a minute. This reduces absorption into the body, which matters most in children.</li>
+                    <li>Wait about 20 to 30 minutes, then check the pupil is wide before you examine.</li>
+                    <li><strong>Document</strong> the drug, strength, eye and time, and tell the nurse in charge, so that a large pupil is not later mistaken for a neurological sign.</li>
+                </ol>
+            </div>
+            <div class="rounded-lg border border-gray-200 p-4">
+                <h3 class="font-bold mb-2">How likely is angle closure?</h3>
+                <p class="text-gray-700">Very unlikely. A systematic review put the risk with long-acting or combined drops at between 1 in 3,380 and 1 in 20,000 (Pandit and Taylor, 2000). In the Rotterdam Study, 2 of 6,760 people dilated (0.03%) had an attack. RCEMLearning describes the risk with tropicamide as negligible.</p>
+                <p class="text-gray-700 mt-2">If an attack does happen, it is better that it happens where it will be recognised. Tell the patient the warning signs (right).</p>
+            </div>
+            <div class="rounded-lg border border-blue-200 bg-blue-50 p-4">
+                <h3 class="font-bold mb-2 text-nhs-darkblue">What to tell the patient</h3>
+                <ul class="space-y-1 text-gray-700">
+                    <li>Your vision will be blurred and bright light will dazzle you. Sunglasses help.</li>
+                    <li><strong>Do not drive</strong> until your vision is back to normal. This can take up to 6 hours. (The NHS diabetic eye screening programme advises at least 4 hours.)</li>
+                    <li>Come back straight away, or call 999, if you get a <strong>painful red eye, haloes around lights, headache with nausea or vomiting</strong>, or your vision gets worse rather than better.</li>
+                </ul>
+                <button id="copyAdvice" type="button" class="no-print mt-3 px-3 py-1.5 rounded-full bg-nhs-blue text-white text-xs font-semibold"><i class="fas fa-copy mr-1"></i>Copy this advice</button>
+            </div>
+        </div>
+        <p class="src mt-3">Sources: Pandit RJ, Taylor R. Mydriasis and glaucoma: exploding the myth. Diabet Med 2000;17:693–9. Wolfs RC et al. Rotterdam Study, Arch Ophthalmol 1997. RCEMLearning Sudden Visual Loss (2024). Driving: Minims Tropicamide SmPC ("up to six hours"); GOV.UK, use of mydriatic eye drops in NHS diabetic eye screening (updated May 2025).</p>
+    </section>
+
+    <!-- OPHTHALMOSCOPE -->
+    <section id="scope" class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-3"><i class="fas fa-magnifying-glass text-nhs-blue"></i> Know your ophthalmoscope</h2>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start">
+            <figure class="fig"><div data-art="scope"></div><figcaption>Parts of a direct ophthalmoscope. <span class="illus-note">Illustration.</span></figcaption></figure>
+            <ul class="space-y-2 text-xs md:text-sm text-gray-700">
+                <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>Lens wheel:</strong> start at 0. Turn towards the red (minus) numbers if the patient or you are short-sighted and the view is blurred; towards the black or green (plus) numbers to focus closer, such as on the lens or cornea.</li>
+                <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>Large round beam</strong> for dilated pupils; <strong>small beam</strong> for undilated pupils (less glare and less constriction).</li>
+                <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>Red-free (green) filter</strong> makes blood vessels and haemorrhages stand out. <strong>Blue filter</strong> (on some models) shows fluorescein staining.</li>
+                <li class="p-2.5 bg-gray-50 rounded border border-gray-100"><strong>Brightness:</strong> use the lowest that gives a view; bright light makes the patient look away.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- TECHNIQUE -->
+    <section id="technique" class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-3"><i class="fas fa-person-chalkboard text-nhs-blue"></i> Technique, step by step</h2>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <ol class="space-y-2 text-xs md:text-sm text-gray-700">
+                <li class="flex gap-3 p-2.5 bg-gray-50 rounded border border-gray-100"><span class="font-bold text-nhs-blue w-5 shrink-0">1</span><span><strong>Set up:</strong> dim the room. Explain that you will come close. The patient sits upright and looks at a fixed point on the far wall, keeping both eyes still even if your head blocks the target.</span></li>
+                <li class="flex gap-3 p-2.5 bg-gray-50 rounded border border-gray-100"><span class="font-bold text-nhs-blue w-5 shrink-0">2</span><span><strong>Right eye, right hand, right eye:</strong> examine the patient's right eye with the ophthalmoscope in your right hand at your right eye. Swap everything for the left. This stops your noses colliding.</span></li>
+                <li class="flex gap-3 p-2.5 bg-gray-50 rounded border border-gray-100"><span class="font-bold text-nhs-blue w-5 shrink-0">3</span><span><strong>Red reflex:</strong> from about arm's length, look through the pupil. You should see an even orange-red glow. A dark area or no reflex suggests something in the way: cataract, vitreous haemorrhage, a large detachment, or in a child, a tumour (retinoblastoma) or congenital cataract.</span></li>
+                <li class="flex gap-3 p-2.5 bg-gray-50 rounded border border-gray-100"><span class="font-bold text-nhs-blue w-5 shrink-0">4</span><span><strong>Move in</strong> along a line about 15° from the patient's temporal side, keeping the red reflex in view, until you are very close (almost touching the lashes). Rest your free hand on their forehead; your thumb can lift the upper lid.</span></li>
+                <li class="flex gap-3 p-2.5 bg-gray-50 rounded border border-gray-100"><span class="font-bold text-nhs-blue w-5 shrink-0">5</span><span><strong>Find a blood vessel</strong> and focus on it with the lens wheel. Follow it towards the disc: the branches join together, like the arrowheads pointing back along a river, as you get nearer the disc.</span></li>
+                <li class="flex gap-3 p-2.5 bg-gray-50 rounded border border-gray-100"><span class="font-bold text-nhs-blue w-5 shrink-0">6</span><span><strong>The disc:</strong> colour (pink-orange, not white), cup (normally less than half the disc width), margins (sharp, not blurred), and vessels (are veins pulsating?).</span></li>
+                <li class="flex gap-3 p-2.5 bg-gray-50 rounded border border-gray-100"><span class="font-bold text-nhs-blue w-5 shrink-0">7</span><span><strong>The four quadrants:</strong> follow each main vessel out (up-and-out, down-and-out, up-and-in, down-and-in). Look for haemorrhages, cotton wool spots, exudates, emboli and narrowing where arteries cross veins.</span></li>
+                <li class="flex gap-3 p-2.5 bg-gray-50 rounded border border-gray-100"><span class="font-bold text-nhs-blue w-5 shrink-0">8</span><span><strong>The macula last:</strong> about two disc widths temporal to the disc. Ask the patient to look straight into the light for a moment. It is uncomfortable, so be quick.</span></li>
+                <li class="flex gap-3 p-2.5 bg-gray-50 rounded border border-gray-100"><span class="font-bold text-nhs-blue w-5 shrink-0">9</span><span><strong>Record</strong> each eye, whether dilated, and what you could and could not see (for example "disc and posterior pole only, undilated").</span></li>
+            </ol>
+            <div class="space-y-3">
+                <figure class="fig"><div data-art="technique"></div><figcaption>From above: approach the patient's right eye from their right side, about 15° out from straight ahead. <span class="illus-note">Illustration.</span></figcaption></figure>
+                <div class="p-3 rounded-lg border border-blue-100 bg-blue-50 text-xs md:text-sm text-gray-700">
+                    <p class="font-bold text-nhs-darkblue mb-1">Can't see anything?</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Too far away: get closer than feels natural.</li>
+                        <li>Out of focus: turn the lens wheel slowly through red and black numbers.</li>
+                        <li>Pupil too small: use the small beam, dim the lights further, or dilate if safe.</li>
+                        <li>Patient moving their eyes: give them a definite target and remind them.</li>
+                        <li>No red reflex at all: the problem is in the media. This is a finding in itself; ultrasound by a trained clinician, or ophthalmology, may be needed.</li>
+                    </ul>
+                </div>
+                <div class="p-3 rounded-lg border border-gray-200 text-xs md:text-sm text-gray-700">
+                    <p class="font-bold mb-1"><i class="fas fa-wave-square text-nhs-blue mr-1"></i>Ocular ultrasound</p>
+                    <p>Point-of-care ultrasound can help show a retinal detachment or vitreous haemorrhage when the fundus cannot be seen. It needs training, and must not be done if a ruptured globe is possible. It does not replace ophthalmology review.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NORMAL FUNDUS -->
+    <section id="normal" class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-3"><i class="fas fa-circle text-emerald-600"></i> The normal fundus</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
+            <figure class="fig relative">
+                <div data-art="fundus" data-opts='{"preset":"normal","label":"Normal right fundus"}'></div>
+                <div class="absolute text-[10px] md:text-xs font-semibold text-white" style="left:68%;top:56%">Disc</div>
+                <div class="absolute text-[10px] md:text-xs font-semibold text-white" style="left:30%;top:56%">Macula</div>
+                <div class="absolute text-[10px] md:text-xs font-semibold text-white" style="left:30%;top:18%">Vein</div>
+                <div class="absolute text-[10px] md:text-xs font-semibold text-white" style="left:48%;top:30%">Artery</div>
+                <figcaption>Right eye. The disc is on the nasal side, the macula two disc widths temporal. Arteries are thinner and paler than veins (about 2:3). <span class="illus-note">Illustration.</span></figcaption>
+            </figure>
+            <div class="text-xs md:text-sm text-gray-700 space-y-2">
+                <p class="font-bold">A normal disc is:</p>
+                <ul class="list-disc pl-5 space-y-1">
+                    <li><strong>Pink-orange</strong> with a paler central cup.</li>
+                    <li><strong>Cup less than about half</strong> the disc width (cup-to-disc ratio 0.3 to 0.5 is common). A larger cup, or a difference between the eyes, can mean glaucoma.</li>
+                    <li><strong>Sharp margins</strong>, with vessels clearly seen crossing the edge.</li>
+                    <li><strong>Spontaneous venous pulsation</strong> at the disc, if you see it, is reassuring about intracranial pressure, but a sizeable minority of healthy people do not have visible pulsation, so its absence alone means little.</li>
+                </ul>
+                <p class="font-bold mt-3">Describe what you see, not a diagnosis:</p>
+                <p class="chip bg-slate-100 rounded p-2">R fundus (dilated): red reflex present. Disc pink, CDR 0.3, margins sharp. Vessels normal calibre, no haemorrhages or exudates. Macula normal.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="p-4 md:p-8 border-b border-gray-200">
+        <h2 class="text-base md:text-lg font-bold flex items-center gap-2 mb-1"><i class="fas fa-images text-nhs-blue"></i> Abnormal fundi: what you see and what to do</h2>
+        <p class="text-xs text-gray-500 mb-4">All right eyes, drawn to show the key features clearly. Real fundi are subtler. Tap a picture's heading for the full explanation.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4" id="fundusGallery"></div>
+    </section>
+
+    <section class="p-4 md:p-8">
+        <a href="cases.html" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-800 text-white text-xs font-semibold"><i class="fas fa-user-doctor"></i> Practise with the worked cases</a>
+    </section>
+
+
+    <footer class="bg-slate-50 p-4 md:p-6 text-center border-t border-gray-200 text-xs text-gray-500 space-y-1">
+        <p><strong>Educational aid only.</strong> It does not replace local policies, clinical judgement, or senior and ophthalmology advice. Not for use as a clinical record.</p>
+        <p>Drawings are teaching illustrations made for this app; the photos on the Photos page are openly licensed and credited. Check drug doses in the current BNF. See <a href="sources.html" class="underline">Sources</a> for what each section is based on. | EM Evidence</p>
+        <button onclick="window.print()" class="no-print mt-2 px-4 py-1.5 rounded-full bg-slate-800 text-white text-xs font-semibold"><i class="fas fa-print mr-1"></i>Print this page</button>
+    </footer>
+</div>
+<script src="art.js"></script>
+<script>
+(function () {
+    var B = {
+        now: '<span class="badge badge-now">Immediate</span>',
+        same: '<span class="badge badge-same">Same day</span>',
+        urgent: '<span class="badge badge-urgent">Urgent</span>',
+        routine: '<span class="badge badge-routine">Routine</span>'
+    };
+    var items = [
+        { p: 'papilloedema', t: 'Papilloedema', b: 'now',
+          see: 'Swollen, pink, raised disc with blurred margins; vessels disappear as they cross the edge; flame haemorrhages and cotton wool spots around the disc; no cup. Usually both eyes.',
+          act: 'Raised intracranial pressure until proved otherwise: tumour, venous sinus thrombosis, idiopathic intracranial hypertension, malignant hypertension. Senior review and urgent imaging (CT, often with venography). Do not dilate if neurological observations are needed. Check blood pressure.' },
+        { p: 'crao', t: 'Central retinal artery occlusion', b: 'now',
+          see: 'Pale, milky retina; cherry-red spot at the macula (the fovea keeps its separate blood supply); thin arteries, sometimes with broken columns of blood ("box-carring"). Vision usually counting fingers or worse, with an RAPD.',
+          act: 'An eye stroke. Contact ophthalmology and the stroke team now (the UK stroke guideline advises joint management). Over 50: check ESR, CRP and full blood count and ask about giant cell arteritis. See <a class="underline" href="vision-loss.html#crao">vision loss: CRAO</a>.' },
+        { p: 'brao', t: 'Branch retinal artery occlusion', b: 'now',
+          see: 'Pale retina in one segment only, often with a bright embolus at an arterial branch point. Loss of the matching half of the field.',
+          act: 'Same pathway as CRAO: same-day ophthalmology and stroke assessment, because the embolus has a source.' },
+        { p: 'crvo', t: 'Central retinal vein occlusion', b: 'urgent',
+          see: '"Blood and thunder": haemorrhages in all four quadrants, swollen tortuous veins, cotton wool spots, often a swollen disc. Painless blurred vision.',
+          act: 'Urgent ophthalmology referral (discuss the same day; local pathways vary). Check blood pressure, glucose, full blood count and lipids. Treatment of macular oedema is by ophthalmology.' },
+        { p: 'brvo', t: 'Branch retinal vein occlusion', b: 'urgent',
+          see: 'Flame haemorrhages and cotton wool spots in one sector, along a vein, often where an artery crosses it.',
+          act: 'Urgent eye clinic referral; check and treat vascular risk factors.' },
+        { p: 'detachment', t: 'Retinal detachment', b: 'now',
+          see: 'A grey, billowing, folded area of retina with darker vessels running over it, usually starting in the periphery. Often hard to see with a direct ophthalmoscope.',
+          act: 'Flashes, floaters and a shadow or curtain: refer immediately. Whether the macula is still attached (central acuity preserved) affects how quickly surgery is needed.' },
+        { p: 'vitreous', t: 'Vitreous haemorrhage', b: 'same',
+          see: 'Poor or absent red reflex with a hazy, dark red view and no clear detail.',
+          act: 'Same-day ophthalmology. Assume a retinal tear or detachment unless there is a clear alternative such as proliferative diabetic retinopathy. Ultrasound may be needed to see behind the blood.' },
+        { p: 'diabetic', t: 'Proliferative diabetic retinopathy', b: 'urgent',
+          see: 'Dot and blot haemorrhages, yellow hard exudates, cotton wool spots, and fine new vessels on or near the disc.',
+          act: 'Not usually an ED emergency on its own, but new vessels bleed: refer urgently to the eye clinic or diabetic eye service, and same day if vision has dropped.' },
+        { p: 'hypertensive', t: 'Hypertensive retinopathy', b: 'now',
+          see: 'Narrow arteries, nipping where arteries cross veins, flame haemorrhages, cotton wool spots, a star of exudates around the macula and, when severe, swollen discs.',
+          act: 'With very high blood pressure, haemorrhages, exudates or disc swelling suggest a hypertensive emergency: senior medical review and controlled blood pressure reduction under local guidance.' },
+        { p: 'glaucoma', t: 'Glaucomatous cupping', b: 'routine',
+          see: 'Large, deep cup (here about 0.8 of the disc width) with vessels bending sharply over its edge. A cup much larger in one eye than the other is also suspicious.',
+          act: 'Chronic glaucoma is painless and not an emergency: advise review by an optometrist or GP referral to the eye clinic. Very high pressure with a painful red eye is different: see angle closure.' },
+        { p: 'atrophy', t: 'Optic atrophy', b: 'urgent',
+          see: 'A pale, white disc with sharp margins.',
+          act: 'The end result of damage to the optic nerve (old optic neuritis, compression, ischaemia, glaucoma). Not an acute finding, but if new or unexplained it needs urgent eye or neurology investigation.' },
+        { p: 'aion-arteritic', t: 'Arteritic ischaemic optic neuropathy', b: 'now',
+          see: 'A swollen, chalky-white disc, sometimes with small haemorrhages, in an older person with sudden visual loss.',
+          act: 'Giant cell arteritis until proved otherwise. Start high-dose steroids without waiting for tests and get same-day ophthalmology (BSR 2020). See <a class="underline" href="vision-loss.html#gca">vision loss: GCA</a>.' },
+        { p: 'terson', t: 'Subhyaloid haemorrhage', b: 'now',
+          see: 'A boat-shaped haemorrhage with a flat upper edge (a fluid level) near the disc or macula.',
+          act: 'With sudden severe headache this can accompany subarachnoid haemorrhage (Terson syndrome). Treat as a possible subarachnoid haemorrhage.' },
+        { p: 'amd', t: 'Wet age-related macular degeneration', b: 'urgent',
+          see: 'Haemorrhage, grey-green membrane, exudate or drusen (yellow spots) at the macula. Distortion of straight lines or a new central blur.',
+          act: 'NICE NG82: urgent referral to a macula service, normally within 1 working day, but not an emergency.' }
+    ];
+    document.getElementById('fundusGallery').innerHTML = items.map(function (it) {
+        return '<details class="fig" open><summary class="block"><div class="fundus-art" data-p="' + it.p + '"></div>' +
+            '<div class="p-2 flex items-center justify-between gap-2 border-t border-gray-100"><span class="font-bold text-sm">' + it.t + '</span>' + B[it.b] + '</div></summary>' +
+            '<div class="px-3 pb-3 text-xs text-gray-700 space-y-1"><p><strong>You see:</strong> ' + it.see + '</p><p><strong>What to do:</strong> ' + it.act + '</p></div></details>';
+    }).join('');
+    document.querySelectorAll('.fundus-art').forEach(function (el) {
+        var t = el.parentNode.querySelector('.font-bold').textContent;
+        el.innerHTML = window.EyeArt.fundus({ preset: el.getAttribute('data-p'), label: t + ', illustration' });
+    });
+    document.getElementById('copyAdvice').addEventListener('click', function () {
+        var btn = this;
+        var txt = 'You have had drops to widen (dilate) your pupils.\n- Your vision will be blurred and bright light will dazzle you. Sunglasses help.\n- Do not drive until your vision is back to normal. This can take up to 6 hours.\n- Come back straight away, or call 999, if you get a painful red eye, haloes around lights, a headache with feeling or being sick, or your vision gets worse rather than better.';
+        if (!navigator.clipboard) return;
+        navigator.clipboard.writeText(txt).then(function () {
+            btn.innerHTML = '<i class="fas fa-check mr-1"></i>Copied';
+            setTimeout(function () { btn.innerHTML = '<i class="fas fa-copy mr-1"></i>Copy this advice'; }, 1500);
+        }).catch(function () {});
+    });
+})();
+</script>
+
+<script src="sw-register.js"></script>
+</body>
+</html>
